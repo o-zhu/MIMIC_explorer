@@ -1,3 +1,11 @@
+# MIMIC Atlas — recovery edition
+
+**Current status (2026-11-26):** The original deployed source was not recovered. The previous README is retained below as historical documentation, not a list of current files. New executable local-import workbench: `dist/`. See [Recovery ledger](RECOVERY.md) and [Workbench guide](WORKBENCH.md). No patient data or original fitted models are included. The previous site was not overwritten.
+
+---
+
+## Historical README (verbatim)
+
 # MIMIC Atlas
 
 An independent clinical data explorer designed for anesthesiology residents and attendings. Built as a dependency-free static application with local typefaces and responsive SVG charts.

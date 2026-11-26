@@ -1,0 +1,7 @@
+{
+  "fixture": "artificial; not patient data",
+  "assertions": 12,
+  "eligible": 47,
+  "status": "fit",
+  "deterministic": true
+}
