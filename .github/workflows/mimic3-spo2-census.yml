@@ -29,10 +29,13 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 325
     env:
-      MIMIC_CENSUS_CACHE: ${{ runner.temp }}/mimic3-spo2-cache
       MIMIC_CENSUS_BRANCH: research/mimic3-spo2-eligibility-20261127
       MIMIC_CENSUS_OUT: research/mimic3-spo2-eligibility
     steps:
+      - name: Set the runtime checkpoint directory
+        shell: bash
+        run: printf 'MIMIC_CENSUS_CACHE=%s\n' "$RUNNER_TEMP/mimic3-spo2-cache" >> "$GITHUB_ENV"
+
       - name: Check out the authorized research branch
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
