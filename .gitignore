@@ -12,3 +12,11 @@ scripts/output/
 __pycache__/
 .env
 .DS_Store
+
+# Only the verified open-access census derivatives are versioned.
+!audits/spo2/*.csv
+!audits/spo2/clinical_demo/*.csv
+!audits/spo2/waveform/*.csv
+private-results/
+restricted-results/
+audits/spo2/waveform/six_hour_windows.csv

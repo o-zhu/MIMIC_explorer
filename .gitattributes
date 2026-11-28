@@ -1,0 +1,5 @@
+# Preserve the exact audited bytes and checksum-verifiable source license copies.
+audits/spo2/*.csv -text
+audits/spo2/**/*.csv -text
+audits/spo2/**/*.csv.gz -text
+audits/spo2/**/LICENSE.txt -text

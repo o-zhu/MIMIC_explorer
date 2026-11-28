@@ -1,0 +1,12 @@
+{
+  "source_csv": "six_hour_windows.csv",
+  "source_csv_sha256": "6ffd82c0b249fb58d6f06acc651a15f67e8e9ef03e3979bab3342da52104913d",
+  "source_csv_bytes": 7790955,
+  "published_file": "six_hour_windows.csv.gz",
+  "published_file_sha256": "24c877c7a2b49121d80cfb18cff9f3ff3badbd8cc956a697dafdefce3ff3f848",
+  "published_file_bytes": 1391648,
+  "roundtrip_exact": true,
+  "gzip_mtime": 0,
+  "script_sha256": "184e2119706d928ae1c8c1ae8809e5ae0f8c4778afc2fda912c7c944a246b7bc",
+  "note": "The raw CSV is regenerated locally; the lossless gzip is versioned in GitHub."
+}

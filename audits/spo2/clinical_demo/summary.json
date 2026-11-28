@@ -1,0 +1,81 @@
+{
+  "dataset": "mimic-iv-demo-2.2",
+  "scope": "every input subject, admission, and ICU stay; no sampling cap",
+  "base_commit": "fa04f4c23ace7b7838edb261a8296a61687102ef",
+  "patients": 100,
+  "hospital_admissions": 275,
+  "icu_stays": 140,
+  "patients_with_any_valid_spo2": 100,
+  "stays_with_any_valid_spo2": 140,
+  "valid_unique_spo2_timestamps": 13496,
+  "conflicting_timestamps_excluded": 0,
+  "redundant_same_value_rows": 0,
+  "max_longest_contiguous_minute_bins_any_stay": 23,
+  "patients_two_consecutive_dense_icu_days": 0,
+  "patients_two_consecutive_sparse_icu_days": 55,
+  "patients_two_consecutive_sparse_hospital_days": 56,
+  "documented_ventilation_episodes": 65,
+  "ventilation_anchors_with_full_6h_no_documented_invasive_lookback_candidates": 8,
+  "initial_or_early_ventilation_uncertain_prevalence": 28,
+  "planned_extubation_candidates": 49,
+  "unplanned_extubations": 1,
+  "observed_48h_recovery_proxies": 20,
+  "pre_ventilation_dense_6h_candidates": 0,
+  "pre_recovery_dense_6h_candidates": 0,
+  "icu_day_windows": 588,
+  "full_icu_day_windows": 448,
+  "sparse_qualified_icu_day_windows": 435,
+  "hospital_day_windows": 2014,
+  "full_hospital_day_windows": 1740,
+  "sparse_qualified_hospital_day_windows": 436,
+  "median_of_stay_median_chart_intervals_minutes": 60.0,
+  "chart_scan": {
+    "chartevents_rows_scanned": 668862,
+    "spo2_rows_selected": 13540,
+    "valid_source_rows_before_deduplication": 13496,
+    "excluded_outside_icu_interval": 44
+  },
+  "procedure_scan": {
+    "rows_scanned": 1468,
+    "respiratory_rows_selected": 132
+  },
+  "policy_sha256": "3b37e63035c2122483455e35c88a19692833d57f93fd589b5d82cede987ebf5c",
+  "outputs": {
+    "subjects.csv": {
+      "rows": 100,
+      "sha256": "a13fd4aa32fecbfc27cc83199c7db7f368f6de82e537e310ef15bbdce50b9ee3"
+    },
+    "admissions.csv": {
+      "rows": 275,
+      "sha256": "60ba61d103fb83011fa8f8262abc13d116b453b3017ce09a986050643ef49a9e"
+    },
+    "stays.csv": {
+      "rows": 140,
+      "sha256": "31213fd9a598bc5043c2b4a19417a390566d8c307dbf26098638d965bfa2f094"
+    },
+    "days.csv": {
+      "rows": 2602,
+      "sha256": "0aacccff11c901222e82601a27df347bf0216a2cf368ab49022e25b5f68d859f"
+    },
+    "events.csv": {
+      "rows": 115,
+      "sha256": "1342f1f78f06558dd032e5ddc76e3bd22622993c018edf360c1fc9db9044e835"
+    },
+    "ventilation_intervals.csv": {
+      "rows": 65,
+      "sha256": "097aba95ba1fd4c444d9d0d5fa666027142886b656fd9cb664821a2f54ff2fde"
+    }
+  },
+  "census_completed_for_all_supplied_inputs": true,
+  "full_mimic_iv_census_completed": false,
+  "full_release_completeness": "not_a_full_release",
+  "source_type": "charted_icu_ehr_not_continuous_monitor_numerics",
+  "limitations": [
+    "Demo counts do not describe the full MIMIC-IV release.",
+    "Charted measurements do not establish monitor-level SpO2 variability.",
+    "No waveform linkage is implied; join exact subject/admission identity and timestamps separately.",
+    "Invasive ventilation documentation includes planned/postoperative support; respiratory decompensation requires adjudication.",
+    "The 48h extubation proxy is provisional; absence of a recorded intervention does not prove physiologic recovery.",
+    "No SampEn values are computed; finite-template counts and estimator stability must be audited in a later analysis."
+  ]
+}

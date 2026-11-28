@@ -1,5 +1,17 @@
 # MIMIC Atlas — recovery edition
 
+## SpO₂ entropy eligibility census · 2026-11-27
+
+New measured, reproducible availability logs are in **[audits/spo2](audits/spo2/README.md)**. They screen the complete **public MIMIC-IV Waveform v0.1.0** and **clinical demo v2.2**, retain every source patient/record and exclusion, and distinguish recording-day signal candidates from admission-aligned and event-linked analyses. The full credentialed MIMIC-IV clinical release is **not connected or enumerated**. These logs do not certify entropy precision or clinical decompensation/recovery.
+
+- [Patient/admission screening log](audits/spo2/patient_admission_log.csv)
+- [Longitudinal signal candidates](audits/spo2/longitudinal_signal_candidates.csv)
+- [Waveform record audit](audits/spo2/waveform/record_log.csv)
+- [Clinical event and prospective-availability log](audits/spo2/clinical_demo/events.csv)
+- [Methods, measured counts, reproduction, and limitations](audits/spo2/README.md)
+
+This adds research logs and scripts; the historical explorer/workbench remains documented below.
+
 **Current status (2026-11-26):** The original deployed source was not recovered. The previous README is retained below as historical documentation, not a list of current files. New executable local-import workbench: `dist/`. See [Recovery ledger](RECOVERY.md) and [Workbench guide](WORKBENCH.md). No patient data or original fitted models are included. The previous site was not overwritten.
 
 ---

@@ -1,0 +1,194 @@
+{
+  "dataset": "mimic-iv-demo-2.2",
+  "source_url": "https://physionet.org/files/mimic-iv-demo/2.2/",
+  "source_checksums": [
+    {
+      "file": "hosp/patients.csv.gz",
+      "bytes": 1083,
+      "sha256": "59dcc6cd8450ddf03ad32cc7d76e41caa4c9633541715987f590c74835cf6fae",
+      "official_checksum_verified": true,
+      "source_url": "https://physionet.org/files/mimic-iv-demo/2.2/hosp/patients.csv.gz"
+    },
+    {
+      "file": "hosp/admissions.csv.gz",
+      "bytes": 11072,
+      "sha256": "910b9f160ffdf1e08ea673585393f347c773ccc87d66875c627584a903ae8493",
+      "official_checksum_verified": true,
+      "source_url": "https://physionet.org/files/mimic-iv-demo/2.2/hosp/admissions.csv.gz"
+    },
+    {
+      "file": "icu/icustays.csv.gz",
+      "bytes": 5667,
+      "sha256": "e05e81aa52a3022e522b6832a898101a69b84e64c17bb344d819e458d5bc21b3",
+      "official_checksum_verified": true,
+      "source_url": "https://physionet.org/files/mimic-iv-demo/2.2/icu/icustays.csv.gz"
+    },
+    {
+      "file": "icu/d_items.csv.gz",
+      "bytes": 57073,
+      "sha256": "1690467a822345226a041c1149237c418aa60098c6b699fb4cef64d73588a01f",
+      "official_checksum_verified": true,
+      "source_url": "https://physionet.org/files/mimic-iv-demo/2.2/icu/d_items.csv.gz"
+    },
+    {
+      "file": "icu/chartevents.csv.gz",
+      "bytes": 5549389,
+      "sha256": "90f096ad3db847ed1aaec073f8d86053c51fea7b616d3b046410e030f083d560",
+      "official_checksum_verified": true,
+      "source_url": "https://physionet.org/files/mimic-iv-demo/2.2/icu/chartevents.csv.gz"
+    },
+    {
+      "file": "icu/procedureevents.csv.gz",
+      "bytes": 44817,
+      "sha256": "37454f286dc1eee6cef666b4fdf91452eb8bea6bfc3cf98d4ad179ebb4a741fa",
+      "official_checksum_verified": true,
+      "source_url": "https://physionet.org/files/mimic-iv-demo/2.2/icu/procedureevents.csv.gz"
+    }
+  ],
+  "dictionary_items": {
+    "220277": {
+      "itemid": "220277",
+      "label": "O2 saturation pulseoxymetry",
+      "abbreviation": "SpO2",
+      "linksto": "chartevents",
+      "category": "Respiratory",
+      "unitname": "%",
+      "param_type": "Numeric",
+      "lownormalvalue": "",
+      "highnormalvalue": ""
+    },
+    "225792": {
+      "itemid": "225792",
+      "label": "Invasive Ventilation",
+      "abbreviation": "Invasive Ventilation",
+      "linksto": "procedureevents",
+      "category": "2-Ventilation",
+      "unitname": "None",
+      "param_type": "Processes",
+      "lownormalvalue": "",
+      "highnormalvalue": ""
+    },
+    "227194": {
+      "itemid": "227194",
+      "label": "Extubation",
+      "abbreviation": "Extubation",
+      "linksto": "procedureevents",
+      "category": "1-Intubation/Extubation",
+      "unitname": "None",
+      "param_type": "Processes",
+      "lownormalvalue": "",
+      "highnormalvalue": ""
+    },
+    "224385": {
+      "itemid": "224385",
+      "label": "Intubation",
+      "abbreviation": "Intubation",
+      "linksto": "procedureevents",
+      "category": "1-Intubation/Extubation",
+      "unitname": "None",
+      "param_type": "Processes",
+      "lownormalvalue": "",
+      "highnormalvalue": ""
+    },
+    "225468": {
+      "itemid": "225468",
+      "label": "Unplanned Extubation (patient-initiated)",
+      "abbreviation": "Unplanned Extubation (patient-initiated)",
+      "linksto": "procedureevents",
+      "category": "1-Intubation/Extubation",
+      "unitname": "None",
+      "param_type": "Processes",
+      "lownormalvalue": "",
+      "highnormalvalue": ""
+    },
+    "225477": {
+      "itemid": "225477",
+      "label": "Unplanned Extubation (non-patient initiated)",
+      "abbreviation": "Unplanned Extubation (non-patient initiated)",
+      "linksto": "procedureevents",
+      "category": "1-Intubation/Extubation",
+      "unitname": "None",
+      "param_type": "Processes",
+      "lownormalvalue": "",
+      "highnormalvalue": ""
+    },
+    "225448": {
+      "itemid": "225448",
+      "label": "Percutaneous Tracheostomy",
+      "abbreviation": "Percutaneous Tracheostomy",
+      "linksto": "procedureevents",
+      "category": "1-Intubation/Extubation",
+      "unitname": "None",
+      "param_type": "Processes",
+      "lownormalvalue": "",
+      "highnormalvalue": ""
+    },
+    "226237": {
+      "itemid": "226237",
+      "label": "Open Tracheostomy",
+      "abbreviation": "Open Tracheostomy",
+      "linksto": "procedureevents",
+      "category": "1-Intubation/Extubation",
+      "unitname": "None",
+      "param_type": "Processes",
+      "lownormalvalue": "",
+      "highnormalvalue": ""
+    }
+  },
+  "policy": {
+    "version": "clinical-spo2-census-1.0",
+    "source_itemid": 220277,
+    "source_type": "charted_icu_ehr_not_continuous_monitor_numerics",
+    "validity": "finite 0 < SpO2 <= 100 percent; values below 50 flagged, retained",
+    "duplicates": "same-time identical values collapse; conflicting values exclude that timestamp",
+    "time": "charttime; exact half-open [start,end) windows; no imputation or concatenation across gaps",
+    "dense_day": {
+      "minutes": 1440,
+      "min_occupied": 1152,
+      "max_missing_run_minutes": 30,
+      "min_contiguous_minutes": 200,
+      "strong_contiguous_minutes": 1000
+    },
+    "dense_6h": {
+      "minutes": 360,
+      "min_occupied": 288,
+      "max_missing_run_minutes": 10,
+      "min_contiguous_minutes": 200
+    },
+    "sparse_hourly_day": {
+      "full_24h_required": true,
+      "min_occupied_hours": 18,
+      "max_missing_run_hours": 4,
+      "across_day_requires_consecutive_days": 2,
+      "interpretation": "descriptive charted trajectories only; NOT daily SampEn eligibility"
+    },
+    "ventilation": "procedureevents item 225792; overlapping/touching intervals merged; onset is documentation, not confirmed respiratory decompensation",
+    "recovery": "explicit planned extubation item 227194 plus 48h in same ICU alive with no documented reinvasive ventilation/intubation/tracheostomy and >=36/48 occupied SpO2 hours; provisional proxy only",
+    "pre_event_windows_hours": [
+      [
+        -6,
+        0
+      ],
+      [
+        -7,
+        -1
+      ],
+      [
+        -12,
+        -6
+      ],
+      [
+        -24,
+        -12
+      ]
+    ],
+    "prospective_availability": "window end is prediction cutoff; only raw observations with known storetime <= cutoff are deduplicated and retained; charttime-only retrospective quality is reported separately",
+    "threshold_status": "prespecified engineering screening choices, not universally validated SampEn cutoffs"
+  },
+  "policy_sha256": "3b37e63035c2122483455e35c88a19692833d57f93fd589b5d82cede987ebf5c",
+  "script_sha256": "0532320de9a3f7850ccdac3b7bca460f47d8ad12bd64ed1dda730487d4807e9d",
+  "python_version": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "base_commit": "fa04f4c23ace7b7838edb261a8296a61687102ef",
+  "time_generated_utc": "2026-11-28T05:04:37.357370+00:00",
+  "license": "ODbL 1.0 for public demo; authorized full release retains its original restrictions"
+}
