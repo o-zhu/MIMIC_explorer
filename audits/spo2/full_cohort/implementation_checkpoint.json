@@ -1,0 +1,22 @@
+{
+  "checkpoint": "implementation-001",
+  "audit_date": "2026-11-28",
+  "timezone": "America/Chicago",
+  "base_commit": "387abc251d5661f554ba151f999afd82abc537e4",
+  "status": "validated_pipeline_awaiting_full_release_authorization",
+  "validation": {
+    "new_synthetic_runner_tests": 11,
+    "existing_census_tests": 48,
+    "total_tests_executed": 59,
+    "result": "passed",
+    "real_full_release_patients_processed": 0,
+    "full_release_throughput_measured": false
+  },
+  "files": {
+    "scripts/run_full_clinical_census.py": "5c935ff88a4ecd079b0fd8acac52b47c0939c7b8ae9229ecda5af8e49c638dd6",
+    "tests/test_full_census_runner.py": "b7a4a4ea02f597376bde81e7717d0595ddf9d01427602600773914da7d8fc9b7",
+    "tests/test_full_census_resume_review.py": "19c6646921d6217f7d7dcbd43e6d22a238e1cb67cb11b292f16e731e2ee17111"
+  },
+  "original_pre_restart_hash_continuity": "unverified; this checkpoint records the reconstructed and rerun-tested files",
+  "public_patient_level_output": false
+}
