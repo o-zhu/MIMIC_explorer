@@ -15,13 +15,13 @@ unknown. This is not a census of all MIMIC-III clinical patients or admissions.
 | Subjects with at least one indexed numerics record | 10,269 |
 | Subjects without an indexed numerics record | 13 |
 | Indexed numerics records enumerated | 22,247 |
-| Headers available in this snapshot | 4,444 |
-| Records decoded and verified against current headers | 167 |
-| Native SpO₂ sample positions inspected, summed over records | 9,343,804 |
-| Valid native SpO₂ observations, summed over records | 7,610,978 |
-| Patients with at least one qualifying signal window | 78 |
-| Patients with qualifying windows on ≥2 recording days within one record | 50 |
-| Patients with ≥2 stricter daily profiles within one record | 33 |
+| Headers available in this snapshot | 22,247 |
+| Records decoded and verified against current headers | 7,284 |
+| Native SpO₂ sample positions inspected, summed over records | 436,441,434 |
+| Valid native SpO₂ observations, summed over records | 373,812,336 |
+| Patients with at least one qualifying signal window | 3,542 |
+| Patients with qualifying windows on ≥2 recording days within one record | 2,205 |
+| Patients with ≥2 stricter daily profiles within one record | 1,344 |
 
 The last three rows are **signal candidates**, not clinically verified study
 participants. Counts are lower bounds while applicable records remain unassessed.
@@ -32,8 +32,8 @@ have not been merged into unique patient-time.
 
 | Native sampling / window | Decoded records | Patients with a qualifying window | Patients with ≥2 qualifying recording days | Patients with ≥2 strict daily profiles |
 |---|---:|---:|---:|---:|
-| 1 Hz / 30 minutes | 50 | 25 | 18 | 11 |
-| 1/min / 6 hours | 117 | 56 | 34 | 23 |
+| 1 Hz / 30 minutes | 2,458 | 1,392 | 939 | 533 |
+| 1/min / 6 hours | 4,826 | 2,377 | 1,383 | 859 |
 
 Patients can appear in both tiers; those columns must not be added as independent
 patients. A minute-resolution signal is never upsampled to establish 1 Hz eligibility.

@@ -1,60 +1,60 @@
 {
-  "actual_binary_qc_records": 167,
-  "actual_binary_qc_samples_record_sum": 9343804,
+  "actual_binary_qc_records": 7284,
+  "actual_binary_qc_samples_record_sum": 436441434,
   "adult_status": "unknown_clinical_demographics_required",
   "base_commit": "fa04f4c23ace7b7838edb261a8296a61687102ef",
   "candidate_counts_by_cadence": {
     "1hz_30min": {
-      "decoded_records": 50,
-      "multiday_candidate_subjects": 18,
-      "signal_candidate_subjects": 25,
-      "strict_multiday_candidate_subjects": 11
+      "decoded_records": 2458,
+      "multiday_candidate_subjects": 939,
+      "signal_candidate_subjects": 1392,
+      "strict_multiday_candidate_subjects": 533
     },
     "1min_6h": {
-      "decoded_records": 117,
-      "multiday_candidate_subjects": 34,
-      "signal_candidate_subjects": 56,
-      "strict_multiday_candidate_subjects": 23
+      "decoded_records": 4826,
+      "multiday_candidate_subjects": 1383,
+      "signal_candidate_subjects": 2377,
+      "strict_multiday_candidate_subjects": 859
     }
   },
   "checkpoint_header_hash_verification_counts": {
-    "no_checkpoint": 22042,
-    "verified": 205
+    "no_checkpoint": 13476,
+    "verified": 8771
   },
-  "checkpoint_present_records": 205,
-  "checkpoint_set_sha256": "724959aff6edec528870255d53239b63b121ec9e5fc58d6787759ab769fffa43",
+  "checkpoint_present_records": 8771,
+  "checkpoint_set_sha256": "ec1f506c79eb073a65d2d9240bd46bf743a1bfc06205e9df2dca01d7a820d446",
   "checkpoint_validation_counts": {
-    "missing_checkpoint": 22042,
-    "verified_current": 205
+    "missing_checkpoint": 13476,
+    "verified_current": 8771
   },
   "clinical_cohort_ascertainment_complete": false,
   "complete_current_sample_assessment": false,
-  "complete_header_parse": false,
-  "current_header_set_sha256": "8a284988796348eed42fe8bd507e9360e27a746eb9f9503c46e999ae7841651c",
+  "complete_header_parse": true,
+  "current_header_set_sha256": "3913def809ce735bb2dd7a9856311014c268566b6f53c0c2a0e4c7c982d03f38",
   "data_outputs": {
     "multiday_signal_candidates.csv": {
-      "bytes": 28939,
-      "sha256": "bb01ab5429f32877154eead9ff0ec5c26ade552848c39969bbee6f1aeb4b1c06"
+      "bytes": 1209272,
+      "sha256": "d020b06b173a85bc871c09116c9ddf7e9b8daadc0fb50964b6ec284b7f0dd281"
     },
     "patient_log.csv": {
-      "bytes": 5293388,
-      "sha256": "884b0133c132fcf90e0d8ec81b060d9656e223ddcfbd7197d3fe7bc2e300df00"
+      "bytes": 5343489,
+      "sha256": "b3b89ba3e4f4abd24fe198533b9bc804a68a093932f5e334d02f9b57245c2289"
     },
     "record_qc_log.csv.gz": {
-      "bytes": 893130,
-      "sha256": "d4fe5e3552bc4f375541c6c6069ad495d1f27662e40f85c8ccaa242b032e0932"
+      "bytes": 3993200,
+      "sha256": "a682413b3f363b58293fd302b38fb82bf8361315b570fdf795389f2ea5040eba"
     },
     "recording_day_qc.csv.gz": {
-      "bytes": 16577,
-      "sha256": "f1d22797a2d8af805fb5bcac4a964bdc6757a6ce2342aac847187cea62466e48"
+      "bytes": 740576,
+      "sha256": "e525d70e02caec825d45425f78330de2213cee78e385ecde35b412319142c96c"
     },
     "signal_candidates.csv": {
-      "bytes": 44224,
-      "sha256": "5f4d8656ffcc86574d339791a409afc2d04d2060381454cd06d0ff61ac9e9d68"
+      "bytes": 1940989,
+      "sha256": "e91cbe4814472ea77620891fdc7b03cafe47d2dc52a1546ebce478d622061651"
     },
     "windows.csv.gz": {
-      "bytes": 145461,
-      "sha256": "505dc8e9d7b68ce7159f7dd3309892e3f331503ec3169036b35ad2cc845c0c7b"
+      "bytes": 7367744,
+      "sha256": "d7f55c401f16cd620227d70c33776a7ce4ccf6cfbb2d54a5ee8e2d987f25d419"
     }
   },
   "dataset": "MIMIC-III Waveform Database Matched Subset",
@@ -68,17 +68,16 @@
   },
   "export_version": "2026-11-27.1",
   "full_documented_public_signal_census_complete": false,
-  "header_present_records": 4444,
+  "header_present_records": 22247,
   "header_status_counts": {
-    "missing": 17803,
-    "parsed": 4444
+    "parsed": 22247
   },
   "indexed_all_monitor_subjects": 10282,
   "indexed_numeric_records": 22247,
   "indexed_numeric_subjects": 10269,
   "license": "ODbL-1.0",
-  "max_samples_per_decoded_record": 945068,
-  "max_verified_data_bytes_per_record": 34022448,
+  "max_samples_per_decoded_record": 1984611,
+  "max_verified_data_bytes_per_record": 83008656,
   "metric_interpretation": {
     "candidate_lists": "One row per subject; signal sufficiency only. Multiday membership requires at least two qualified recording days in one individual record.",
     "day_origin": "24-hour intervals from each recording start; not hospital admission, ICU entry, or calendar midnight.",
@@ -88,24 +87,24 @@
     "unknown": "Missing, stale, mismatched or failed evidence never becomes a negative eligibility result.",
     "verified_maxima": "Maximum within a single current verified record; lower bounds while any applicable records remain unresolved."
   },
-  "multiday_signal_candidate_subjects": 50,
-  "nominal_spo2_data_bytes_expected_parsed_headers_record_sum": 5885527998,
+  "multiday_signal_candidate_subjects": 2205,
+  "nominal_spo2_data_bytes_expected_parsed_headers_record_sum": 47697039828,
   "patient_signal_status_counts": {
-    "eligible": 78,
-    "ineligible": 23,
+    "eligible": 3542,
+    "ineligible": 602,
     "no_numeric_record": 13,
-    "unknown": 10168
+    "unknown": 6125
   },
   "qc_version": "2026-11-27.2",
   "ready_for_admission_day_analysis": "unknown_clinical_linkage_required",
   "ready_for_recovery_analysis": "unknown_clinical_linkage_required",
   "ready_for_ventilation_analysis": "unknown_clinical_linkage_required",
   "recording_day_counts": {
-    "1hz_30min": 127,
-    "1min_6h": 293,
-    "minimum_eligible": 305,
-    "strict_eligible": 175,
-    "total": 420
+    "1hz_30min": 6175,
+    "1min_6h": 14260,
+    "minimum_eligible": 14946,
+    "strict_eligible": 8796,
+    "total": 20435
   },
   "rules": {
     "1hz_30min": {
@@ -128,21 +127,21 @@
     "windows": "nonoverlapping full windows packed globally from each uninterrupted valid run; crossing recording-day boundaries are retained for signal/event eligibility"
   },
   "sample_audit_status_counts": {
-    "decoded": 167,
-    "excluded_by_header": 32,
-    "failed": 6,
-    "unknown": 22042
+    "decoded": 7284,
+    "excluded_by_header": 1478,
+    "failed": 9,
+    "unknown": 13476
   },
   "sample_entropy_estimator_status": "not_computed_match_counts_unassessed",
   "sample_signal_status_counts": {
-    "eligible": 130,
-    "ineligible": 69,
-    "unknown": 22048
+    "eligible": 6153,
+    "ineligible": 2609,
+    "unknown": 13485
   },
   "schema_version": 1,
   "scope": "All subjects in public RECORDS and all numerics records in public RECORDS-numerics; NOT all MIMIC-III clinical patients or admissions",
   "scope_status": "complete_public_index_census",
-  "signal_candidate_subjects": 78,
+  "signal_candidate_subjects": 3542,
   "source_indexes": {
     "RECORDS": {
       "bytes": 133666,
@@ -153,14 +152,13 @@
       "sha256": "c930ae1c51f45c7326659b8cfe2bc8491b34e3ee50045f9e62d01738ba33bebd"
     }
   },
-  "spo2_advertised_header_records": 4353,
+  "spo2_advertised_header_records": 21599,
   "spo2_header_status_counts": {
-    "absent": 91,
-    "single_percent_channel": 4353,
-    "unknown": 17803
+    "absent": 648,
+    "single_percent_channel": 21599
   },
-  "strict_multiday_signal_candidate_subjects": 33,
-  "subjects_with_known_nominal_overlap": 73,
+  "strict_multiday_signal_candidate_subjects": 1344,
+  "subjects_with_known_nominal_overlap": 372,
   "subjects_without_numeric_record": [
     8906,
     21514,
@@ -177,14 +175,14 @@
     87500
   ],
   "subjects_without_numeric_record_count": 13,
-  "valid_spo2_samples_record_sum": 7610978,
-  "verified_data_bytes_record_sum": 276413418,
+  "valid_spo2_samples_record_sum": 373812336,
+  "verified_data_bytes_record_sum": 14670865826,
   "window_counts": {
-    "1hz_30min": 3102,
-    "1min_6h": 460,
-    "constant_relative_sd_undefined": 238,
-    "crossing_record_day_boundary": 132,
-    "total": 3562,
-    "variable_eligible": 3324
+    "1hz_30min": 156248,
+    "1min_6h": 22970,
+    "constant_relative_sd_undefined": 7782,
+    "crossing_record_day_boundary": 6575,
+    "total": 179218,
+    "variable_eligible": 171436
   }
 }

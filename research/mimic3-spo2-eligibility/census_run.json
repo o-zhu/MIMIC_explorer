@@ -1,0 +1,37 @@
+{
+  "actual_binary_qc_records": 7284,
+  "base_commit": "fa04f4c23ace7b7838edb261a8296a61687102ef",
+  "bootstrap_seed": {
+    "archive_sha256": "bb2294b9ff9911a5771894b8c808b18c442830e9841bdcb25bb08051ff2e35bb",
+    "restored_files": 4818,
+    "retained_cache_files": 0,
+    "status": "verified"
+  },
+  "clinical_cohort_ascertainment_complete": false,
+  "dataset_version": "1.0",
+  "execution_commit": "2446811f7f2968140bd1b59ecc45c31b2bde7750",
+  "export_returncode": 0,
+  "finished_utc": "2026-11-28T10:19:04.652815+00:00",
+  "full_documented_public_signal_census_complete": false,
+  "github_run_attempt": "1",
+  "github_run_id": "46112951249",
+  "header_present_records": 22247,
+  "headers_returncode": 0,
+  "inventory_returncode": 0,
+  "max_acquisition_minutes": 280.0,
+  "qc_version": "2026-11-27.2",
+  "report_returncode": 0,
+  "request_spacing_seconds": {
+    "headers": 0.5,
+    "raw": 1.0
+  },
+  "runner_sha256": "7411417c86d22d18f636797b3bd39c845c6f6f9e25ac408232a0004dbeb3fa91",
+  "samples_returncode": 0,
+  "schema_version": 1,
+  "source": "https://physionet.org/files/mimic3wdb-matched/1.0/",
+  "source_access": "open_monitor_files_only_no_clinical_tables",
+  "source_guard": {},
+  "started_utc": "2026-11-28T05:38:07.802344+00:00",
+  "stop_reason": "acquisition_deadline_checkpoint_partial_unless_summary_complete",
+  "trigger_commit": "2446811f7f2968140bd1b59ecc45c31b2bde7750"
+}

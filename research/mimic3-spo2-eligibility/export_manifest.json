@@ -1,44 +1,44 @@
 {
   "base_commit": "fa04f4c23ace7b7838edb261a8296a61687102ef",
   "checkpoint_header_hash_verification_counts": {
-    "no_checkpoint": 22042,
-    "verified": 205
+    "no_checkpoint": 13476,
+    "verified": 8771
   },
-  "checkpoint_set_sha256": "724959aff6edec528870255d53239b63b121ec9e5fc58d6787759ab769fffa43",
+  "checkpoint_set_sha256": "ec1f506c79eb073a65d2d9240bd46bf743a1bfc06205e9df2dca01d7a820d446",
   "checkpoint_validation_counts": {
-    "missing_checkpoint": 22042,
-    "verified_current": 205
+    "missing_checkpoint": 13476,
+    "verified_current": 8771
   },
   "export_version": "2026-11-27.1",
-  "header_set_sha256": "8a284988796348eed42fe8bd507e9360e27a746eb9f9503c46e999ae7841651c",
+  "header_set_sha256": "3913def809ce735bb2dd7a9856311014c268566b6f53c0c2a0e4c7c982d03f38",
   "outputs": {
     "multiday_signal_candidates.csv": {
-      "bytes": 28939,
-      "sha256": "bb01ab5429f32877154eead9ff0ec5c26ade552848c39969bbee6f1aeb4b1c06"
+      "bytes": 1209272,
+      "sha256": "d020b06b173a85bc871c09116c9ddf7e9b8daadc0fb50964b6ec284b7f0dd281"
     },
     "patient_log.csv": {
-      "bytes": 5293388,
-      "sha256": "884b0133c132fcf90e0d8ec81b060d9656e223ddcfbd7197d3fe7bc2e300df00"
+      "bytes": 5343489,
+      "sha256": "b3b89ba3e4f4abd24fe198533b9bc804a68a093932f5e334d02f9b57245c2289"
     },
     "record_qc_log.csv.gz": {
-      "bytes": 893130,
-      "sha256": "d4fe5e3552bc4f375541c6c6069ad495d1f27662e40f85c8ccaa242b032e0932"
+      "bytes": 3993200,
+      "sha256": "a682413b3f363b58293fd302b38fb82bf8361315b570fdf795389f2ea5040eba"
     },
     "recording_day_qc.csv.gz": {
-      "bytes": 16577,
-      "sha256": "f1d22797a2d8af805fb5bcac4a964bdc6757a6ce2342aac847187cea62466e48"
+      "bytes": 740576,
+      "sha256": "e525d70e02caec825d45425f78330de2213cee78e385ecde35b412319142c96c"
     },
     "signal_candidates.csv": {
-      "bytes": 44224,
-      "sha256": "5f4d8656ffcc86574d339791a409afc2d04d2060381454cd06d0ff61ac9e9d68"
+      "bytes": 1940989,
+      "sha256": "e91cbe4814472ea77620891fdc7b03cafe47d2dc52a1546ebce478d622061651"
     },
     "summary.json": {
-      "bytes": 7403,
-      "sha256": "c7c613d3dc43cbaed5e7258a76411ae56a2fd7bb919ffb6d6d2cdfe92518c241"
+      "bytes": 7427,
+      "sha256": "3250e270b57b40f5f6f961a6926da03e990a8d55d2029f74359f92cdc1beb9cc"
     },
     "windows.csv.gz": {
-      "bytes": 145461,
-      "sha256": "505dc8e9d7b68ce7159f7dd3309892e3f331503ec3169036b35ad2cc845c0c7b"
+      "bytes": 7367744,
+      "sha256": "d7f55c401f16cd620227d70c33776a7ce4ccf6cfbb2d54a5ee8e2d987f25d419"
     }
   },
   "per_record_verification": "record_qc_log.csv.gz includes each current header hash, checkpoint hash/version, recorded header hash, and explicit validation disposition",
@@ -49,7 +49,7 @@
   "snapshot_semantics": "Each source file is read once per record. Acquisition may continue concurrently; this manifest describes exactly the files read by this export.",
   "source_code_sha256": {
     "scripts/mimic3_spo2_export_log.py": "38b7fdc247cd7fc3dd4d261a964d5fa469acdb85904d0f58ae76aa0098caf16a",
-    "scripts/mimic3_spo2_inventory.py": "74445f325fc674f2b2555055496e49f3fef11db246188214fb7266ee8b3d1816",
+    "scripts/mimic3_spo2_inventory.py": "e01e2377428f1ecc7f493cd50bf3f1fb13113577e3621d46f43c5c0d92342d9e",
     "scripts/mimic3_spo2_qc.py": "74b2849cfc1c4a83f9cbb072b61e467b9bb148aaf73ef52cfddecdf55df5c02c"
   },
   "source_indexes": {
