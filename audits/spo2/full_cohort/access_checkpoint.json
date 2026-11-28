@@ -1,0 +1,40 @@
+{
+  "checkpoint": "access-001",
+  "audit_date": "2026-11-27",
+  "timezone": "America/Chicago",
+  "dataset": "MIMIC-IV clinical v3.1",
+  "base_commit": "49037a6239a79a49220141a70cc694113a55f513",
+  "status": "awaiting_authorized_full_clinical_source",
+  "new_full_clinical_patients_logged": 0,
+  "full_clinical_batches_completed": 0,
+  "full_clinical_census_completed": false,
+  "reference_counts_are_documented_not_measured_here": true,
+  "documented_release_counts": {
+    "patients": 364627,
+    "hospital_admissions": 546028,
+    "icu_stays": 94458,
+    "chartevents_rows": 432997491
+  },
+  "access_checks": {
+    "workspace_full_raw_tables": "not_available",
+    "library_raw_table_or_archive_export": "not_found_in_targeted_search",
+    "configured_database_connector": "not_available",
+    "configured_physionet_or_bigquery_authentication": "not_available",
+    "connected_local_browser": "unavailable_in_this_chat",
+    "cloud_physionet_session": "signed_out; credentialed_user_training_and_DUA_required"
+  },
+  "completed_public_audit_preserved": {
+    "waveform_version": "0.1.0",
+    "waveform_records": 200,
+    "waveform_subjects": 198,
+    "clinical_demo_subjects": 100,
+    "clinical_demo_is_not_full_cohort_progress": true
+  },
+  "checkpoint_publication_policy": "Publish code, aggregate operational progress, validation, and hashes. Keep credentialed patient-level derivatives in authorized private storage.",
+  "official_sources": [
+    "https://physionet.org/content/mimiciv/3.1/",
+    "https://github.com/MIT-LCP/mimic-code/blob/main/mimic-iv/buildmimic/postgres/validate.sql",
+    "https://physionet.org/content/mimic4wdb/0.1.0/",
+    "https://mimic.mit.edu/docs/gettingstarted/cloud/request.html"
+  ]
+}
