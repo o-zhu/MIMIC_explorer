@@ -1,0 +1,65 @@
+{
+  "base_commit": "fa04f4c23ace7b7838edb261a8296a61687102ef",
+  "checkpoint_header_hash_verification_counts": {
+    "no_checkpoint": 22042,
+    "verified": 205
+  },
+  "checkpoint_set_sha256": "724959aff6edec528870255d53239b63b121ec9e5fc58d6787759ab769fffa43",
+  "checkpoint_validation_counts": {
+    "missing_checkpoint": 22042,
+    "verified_current": 205
+  },
+  "export_version": "2026-11-27.1",
+  "header_set_sha256": "8a284988796348eed42fe8bd507e9360e27a746eb9f9503c46e999ae7841651c",
+  "outputs": {
+    "multiday_signal_candidates.csv": {
+      "bytes": 28939,
+      "sha256": "bb01ab5429f32877154eead9ff0ec5c26ade552848c39969bbee6f1aeb4b1c06"
+    },
+    "patient_log.csv": {
+      "bytes": 5293388,
+      "sha256": "884b0133c132fcf90e0d8ec81b060d9656e223ddcfbd7197d3fe7bc2e300df00"
+    },
+    "record_qc_log.csv.gz": {
+      "bytes": 893130,
+      "sha256": "d4fe5e3552bc4f375541c6c6069ad495d1f27662e40f85c8ccaa242b032e0932"
+    },
+    "recording_day_qc.csv.gz": {
+      "bytes": 16577,
+      "sha256": "f1d22797a2d8af805fb5bcac4a964bdc6757a6ce2342aac847187cea62466e48"
+    },
+    "signal_candidates.csv": {
+      "bytes": 44224,
+      "sha256": "5f4d8656ffcc86574d339791a409afc2d04d2060381454cd06d0ff61ac9e9d68"
+    },
+    "summary.json": {
+      "bytes": 7403,
+      "sha256": "c7c613d3dc43cbaed5e7258a76411ae56a2fd7bb919ffb6d6d2cdfe92518c241"
+    },
+    "windows.csv.gz": {
+      "bytes": 145461,
+      "sha256": "505dc8e9d7b68ce7159f7dd3309892e3f331503ec3169036b35ad2cc845c0c7b"
+    }
+  },
+  "per_record_verification": "record_qc_log.csv.gz includes each current header hash, checkpoint hash/version, recorded header hash, and explicit validation disposition",
+  "qc_version": "2026-11-27.2",
+  "schema_version": 1,
+  "self_hash": "SHA256SUMS.txt includes export_manifest.json; the checksum list does not hash itself.",
+  "set_digest_definition": "SHA256 of sorted index records encoded as record_path + TAB + source-file SHA256 (or None if absent) + LF",
+  "snapshot_semantics": "Each source file is read once per record. Acquisition may continue concurrently; this manifest describes exactly the files read by this export.",
+  "source_code_sha256": {
+    "scripts/mimic3_spo2_export_log.py": "38b7fdc247cd7fc3dd4d261a964d5fa469acdb85904d0f58ae76aa0098caf16a",
+    "scripts/mimic3_spo2_inventory.py": "74445f325fc674f2b2555055496e49f3fef11db246188214fb7266ee8b3d1816",
+    "scripts/mimic3_spo2_qc.py": "74b2849cfc1c4a83f9cbb072b61e467b9bb148aaf73ef52cfddecdf55df5c02c"
+  },
+  "source_indexes": {
+    "RECORDS": {
+      "bytes": 133666,
+      "sha256": "5fc2fbba26a6267c3158a0646db9156070cfab78be2d44e79bbf22f46094dd9a"
+    },
+    "RECORDS-numerics": {
+      "bytes": 845386,
+      "sha256": "c930ae1c51f45c7326659b8cfe2bc8491b34e3ee50045f9e62d01738ba33bebd"
+    }
+  }
+}

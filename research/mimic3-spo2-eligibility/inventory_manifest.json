@@ -1,0 +1,186 @@
+{
+  "all_data_bytes_expected": 6016127468,
+  "base_commit": "fa04f4c23ace7b7838edb261a8296a61687102ef",
+  "bytes_note": "Expected bytes inferred from uncompressed WFDB layout; shared file repeated across records is not deduplicated; not an HTTP Content-Length measurement",
+  "cache_only": true,
+  "cadence_record_counts": {
+    "1.0": 1065,
+    "60.0": 3379
+  },
+  "complete_header_parse": false,
+  "completed_utc": "2026-11-28T05:18:57.700614+00:00",
+  "dataset": "MIMIC-III Waveform Database Matched Subset",
+  "documented_all_monitor_subjects": 10282,
+  "documented_numeric_records": 22247,
+  "eligibility_scope": "All actual sample, admission-day, ventilation and recovery eligibility remains unknown from headers alone",
+  "header_scope": "Full public RECORDS-numerics index enumerated; only rows marked parsed have inspected headers, remaining rows are explicitly unresolved; no clinical tables or binary samples in this inventory",
+  "header_status_counts": {
+    "not_attempted_cache_only": 17788,
+    "parsed": 4444,
+    "unresolved_previous_source_error": 15
+  },
+  "indexed_all_monitor_subjects": 10282,
+  "indexed_numeric_records": 22247,
+  "indexed_numeric_subjects": 10269,
+  "license": "ODbL-1.0",
+  "min_request_interval_seconds": 0.5,
+  "network_bytes": 0,
+  "network_requests": 0,
+  "record_inventory_sha256": "7029e6783ed7f4df1b7df9ad45df61c3d169b28705f1f41136fcf3e95fcb592d",
+  "records_nominal_at_least_48h_with_spo2": 1431,
+  "records_numerics_sha256": "c930ae1c51f45c7326659b8cfe2bc8491b34e3ee50045f9e62d01738ba33bebd",
+  "records_processed": 22247,
+  "records_sha256": "5fc2fbba26a6267c3158a0646db9156070cfab78be2d44e79bbf22f46094dd9a",
+  "schema_version": 1,
+  "script_sha256": "e01e2377428f1ecc7f493cd50bf3f1fb13113577e3621d46f43c5c0d92342d9e",
+  "source": "https://physionet.org/content/mimic3wdb-matched/1.0/",
+  "source_attempt_history": {
+    "first_pass": {
+      "completed_utc": "2026-11-28T05:04:03.247517+00:00",
+      "header_status_counts": {
+        "not_attempted_source_stopped": 18239,
+        "parsed": 4008
+      },
+      "min_request_interval_seconds": 0.05,
+      "network_bytes": 4354449,
+      "network_requests": 4000,
+      "started_utc": "2026-11-28T05:00:12.152258+00:00",
+      "stop_reason": "HTTP 429; retry-after=unspecified",
+      "workers": 8
+    },
+    "last_local_stop": {
+      "cached_headers": 4444,
+      "current_pass_errors": [
+        {
+          "error": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://physionet.org/files/mimic3wdb-matched/1.0/p01/p016391/p016391-2157-11-17-07-37n.hea'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+          "record_path": "p01/p016391/p016391-2157-11-17-07-37n"
+        },
+        {
+          "error": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://physionet.org/files/mimic3wdb-matched/1.0/p01/p016353/p016353-2183-08-23-17-54n.hea'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+          "record_path": "p01/p016353/p016353-2183-08-23-17-54n"
+        },
+        {
+          "error": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://physionet.org/files/mimic3wdb-matched/1.0/p01/p017028/p017028-2104-12-14-21-29n.hea'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+          "record_path": "p01/p017028/p017028-2104-12-14-21-29n"
+        },
+        {
+          "error": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://physionet.org/files/mimic3wdb-matched/1.0/p01/p017038/p017038-2113-03-01-19-03n.hea'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+          "record_path": "p01/p017038/p017038-2113-03-01-19-03n"
+        },
+        {
+          "error": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://physionet.org/files/mimic3wdb-matched/1.0/p01/p017041/p017041-2178-03-23-14-22n.hea'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+          "record_path": "p01/p017041/p017041-2178-03-23-14-22n"
+        },
+        {
+          "error": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://physionet.org/files/mimic3wdb-matched/1.0/p01/p017041/p017041-2178-03-23-18-23n.hea'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+          "record_path": "p01/p017041/p017041-2178-03-23-18-23n"
+        },
+        {
+          "error": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://physionet.org/files/mimic3wdb-matched/1.0/p01/p017075/p017075-2196-04-21-18-49n.hea'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+          "record_path": "p01/p017075/p017075-2196-04-21-18-49n"
+        },
+        {
+          "error": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://physionet.org/files/mimic3wdb-matched/1.0/p01/p017075/p017075-2196-04-22-10-13n.hea'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+          "record_path": "p01/p017075/p017075-2196-04-22-10-13n"
+        },
+        {
+          "error": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://physionet.org/files/mimic3wdb-matched/1.0/p01/p017083/p017083-2101-09-02-18-00n.hea'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+          "record_path": "p01/p017083/p017083-2101-09-02-18-00n"
+        },
+        {
+          "error": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://physionet.org/files/mimic3wdb-matched/1.0/p01/p017083/p017083-2101-09-04-16-24n.hea'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+          "record_path": "p01/p017083/p017083-2101-09-04-16-24n"
+        },
+        {
+          "error": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://physionet.org/files/mimic3wdb-matched/1.0/p01/p017092/p017092-2191-05-28-15-48n.hea'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+          "record_path": "p01/p017092/p017092-2191-05-28-15-48n"
+        },
+        {
+          "error": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://physionet.org/files/mimic3wdb-matched/1.0/p01/p017097/p017097-2190-12-16-14-04n.hea'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+          "record_path": "p01/p017097/p017097-2190-12-16-14-04n"
+        },
+        {
+          "error": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://physionet.org/files/mimic3wdb-matched/1.0/p01/p017105/p017105-2114-07-24-11-00n.hea'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+          "record_path": "p01/p017105/p017105-2114-07-24-11-00n"
+        },
+        {
+          "error": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://physionet.org/files/mimic3wdb-matched/1.0/p01/p017122/p017122-2141-03-23-19-45n.hea'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+          "record_path": "p01/p017122/p017122-2141-03-23-19-45n"
+        },
+        {
+          "error": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://physionet.org/files/mimic3wdb-matched/1.0/p01/p017122/p017122-2141-04-08-14-49n.hea'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+          "record_path": "p01/p017122/p017122-2141-04-08-14-49n"
+        }
+      ],
+      "reason": "Freeze verified local checkpoint for durable continuation; no further local source requests",
+      "stopped_utc": "2026-11-28T05:16:59.951595+00:00"
+    },
+    "standard_same_host_probe": {
+      "body_prefix": "Header content received",
+      "headers": {
+        "content-type": "text/plain; charset=utf-8",
+        "date": "Sat, 28 Nov 2026 05:05:06 GMT",
+        "server": "envoy"
+      },
+      "quiet_interval_note": "Approximately 94 seconds after first429; estimated because initial response receipt time was not persisted. Following probe, held until05:06:04UTC before resume.",
+      "relative_path": "p01/p015538/p015538-2192-07-27-15-22n.hea",
+      "status": 200,
+      "utc": "2026-11-28T05:05:06.570288+00:00"
+    }
+  },
+  "spo2_channel_status_counts": {
+    "absent": 91,
+    "single_percent_channel": 4353
+  },
+  "spo2_data_bytes_expected": 5885527998,
+  "started_utc": "2026-11-28T05:18:39.276091+00:00",
+  "stop_reason": "",
+  "subjects_with_spo2_in_header": 2096,
+  "subjects_without_numeric_record": [
+    8906,
+    21514,
+    27235,
+    41863,
+    44908,
+    51670,
+    61856,
+    62564,
+    68676,
+    73020,
+    75261,
+    78678,
+    87500
+  ],
+  "surrogate_end_convention": "Exclusive nominal end = header start + n_samples * canonical sample period; minute/second periods snapped within 1e-9 relative tolerance",
+  "validation_summary": {
+    "failed_headers": 0,
+    "matched_headers": 100,
+    "normalization": "WFDB absent skew/byte_offset None normalized to0; absent samps_per_frame None normalized to1",
+    "requested_headers": 100,
+    "scope": "real cached public headers only; no binary samples or clinical outcomes",
+    "signal_descriptors_matched": 1700,
+    "verified_fields": [
+      "n_signals",
+      "n_samples",
+      "fs_hz",
+      "surrogate_start",
+      "file_name",
+      "fmt",
+      "samps_per_frame",
+      "skew",
+      "byte_offset",
+      "adc_gain",
+      "baseline",
+      "units",
+      "adc_res",
+      "adc_zero",
+      "init_value",
+      "checksum",
+      "block_size",
+      "sig_name"
+    ],
+    "wfdb_version": "5.5.1"
+  },
+  "version": "1.0",
+  "workers": 2
+}

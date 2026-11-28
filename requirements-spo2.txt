@@ -1,0 +1,6 @@
+# Public monitor acquisition / signal-quality audit. Clinical linkage is stdlib.
+numpy>=1.24
+requests>=2.31
+httpx[socks]>=0.28
+# Optional independent reference checks; the primary decoder is locally tested.
+wfdb>=4.1

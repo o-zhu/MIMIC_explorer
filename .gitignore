@@ -12,3 +12,10 @@ scripts/output/
 __pycache__/
 .env
 .DS_Store
+
+# Only these open-monitor audit CSVs are publishable. Clinical linkage outputs
+# must be written outside this repository; acquisition caches remain untracked.
+!research/mimic3-spo2-eligibility/patient_log.csv
+!research/mimic3-spo2-eligibility/signal_candidates.csv
+!research/mimic3-spo2-eligibility/multiday_signal_candidates.csv
+!research/mimic3-spo2-eligibility/record_inventory.csv

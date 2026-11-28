@@ -1,6 +1,8 @@
 # MIMIC Atlas — recovery edition
 
-**Current status (2026-11-26):** The original deployed source was not recovered. The previous README is retained below as historical documentation, not a list of current files. New executable local-import workbench: `dist/`. See [Recovery ledger](RECOVERY.md) and [Workbench guide](WORKBENCH.md). No patient data or original fitted models are included. The previous site was not overwritten.
+**SpO₂ research audit (2026-11-27):** [MIMIC-III eligibility log and measured status](research/mimic3-spo2-eligibility/STATUS.md). The new log enumerates every public matched-monitor subject and numerics record, with actual sample-quality results where assessed, separate 1-Hz and minute-resolution tiers, explicit unresolved records, and a resumable batch pipeline. Admission-day, ventilation, and recovery eligibility requires authorized clinical linkage and is currently unknown. Read the completeness flags before treating this as a finished cohort.
+
+**Application recovery status (2026-11-26):** The original deployed source was not recovered. The previous README is retained below as historical documentation, not a list of current files. New executable local-import workbench: `dist/`. See [Recovery ledger](RECOVERY.md) and [Workbench guide](WORKBENCH.md). The recovery workbench includes no original patient dataset or fitted models; the new research directory contains open-monitor-derived audit logs. The previous site was not overwritten.
 
 ---
 

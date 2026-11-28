@@ -1,0 +1,10 @@
+{
+  "scope": "synthetic header/parser and shared-cooldown tests; not patient findings",
+  "utc": "2026-11-28T05:18:56.783191+00:00",
+  "command": "python -m unittest discover -s tests -p test_mimic3_spo2_inventory.py -v",
+  "exit_code": 0,
+  "stdout": "",
+  "stderr": "test_byte_offset_sample_multiplier_and_adc_zero_baseline (test_mimic3_spo2_inventory.HeaderTests.test_byte_offset_sample_multiplier_and_adc_zero_baseline) ... ok\ntest_clear_cooldown_allows_request (test_mimic3_spo2_inventory.HeaderTests.test_clear_cooldown_allows_request) ... ok\ntest_duplicates_preserved (test_mimic3_spo2_inventory.HeaderTests.test_duplicates_preserved) ... ok\ntest_malformed_and_multisegment_fail_closed (test_mimic3_spo2_inventory.HeaderTests.test_malformed_and_multisegment_fail_closed) ... ok\ntest_minute_precision_and_exclusive_duration (test_mimic3_spo2_inventory.HeaderTests.test_minute_precision_and_exclusive_duration) ... ok\ntest_nonzero_baseline_units_and_interleaving (test_mimic3_spo2_inventory.HeaderTests.test_nonzero_baseline_units_and_interleaving) ... ok\ntest_pleth_is_not_spo2 (test_mimic3_spo2_inventory.HeaderTests.test_pleth_is_not_spo2) ... ok\ntest_shared_cooldown_honors_qc_blocked_and_future_hold (test_mimic3_spo2_inventory.HeaderTests.test_shared_cooldown_honors_qc_blocked_and_future_hold) ... ok\ntest_units_need_review (test_mimic3_spo2_inventory.HeaderTests.test_units_need_review) ... ok\ntest_unknown_eligibility_from_metadata (test_mimic3_spo2_inventory.HeaderTests.test_unknown_eligibility_from_metadata) ... ok\n\n----------------------------------------------------------------------\nRan 10 tests in 0.003s\n\nOK\n",
+  "test_file_sha256": "8f89473166b90bba0ed740e4f14c5ebd60d5be4f3296ceaca719f0f4e2615ef2",
+  "script_sha256": "e01e2377428f1ecc7f493cd50bf3f1fb13113577e3621d46f43c5c0d92342d9e"
+}
