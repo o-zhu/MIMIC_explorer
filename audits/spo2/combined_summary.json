@@ -1,0 +1,61 @@
+{
+  "base_commit": "fa04f4c23ace7b7838edb261a8296a61687102ef",
+  "scope": "complete_named_public_inputs_only; full credentialed MIMIC-IV not connected",
+  "full_mimic_iv_census_completed": false,
+  "clinical_input_dataset": "mimic-iv-demo-2.2",
+  "clinical_subjects": 100,
+  "waveform_subjects": 198,
+  "distinct_subjects_across_public_sources": 294,
+  "subjects_present_in_both_public_sources": 4,
+  "patient_admission_log_rows": 469,
+  "waveform_records_with_exact_clinical_time_overlap": 5,
+  "waveform_admissions_with_exact_clinical_time_overlap": 4,
+  "linked_admission_or_icu_day_rows": 49,
+  "admissions_with_two_hospital_days_2s_30min": 3,
+  "admissions_with_two_hospital_days_5s_30min": 3,
+  "admissions_with_two_icu_days_2s_30min": 3,
+  "admissions_with_two_dense_hospital_days": 1,
+  "longitudinal_signal_candidate_admissions": 108,
+  "public_demo_documented_events_screened_for_waveform_linkage": 115,
+  "documented_events_with_same_admission_and_event_icu_waveform_linkage": 0,
+  "documented_NIV_markers_with_window_audits": 4,
+  "event_readiness_for_unlinked_waveform_admissions": "unknown_not_a_negative_outcome",
+  "clinical_event_definition": "selected procedure documentation; not comprehensive respiratory-support phenotyping",
+  "same_patient_different_admission_events_joined": 0,
+  "grid_policy": "observed medians in full2s/5s bins; no interpolation; complete600/900(2s) or240/360(5s) bins for20/30min; earliest segment",
+  "input_hashes": {
+    "audits/spo2/waveform/record_log.csv": "001473e86bcd9cc2860f22a1eb5d3fec2fd0270f2208acdaa032c5238b4aa79d",
+    "audits/spo2/waveform/day_log.csv": "dd2cf1269c5226e6e655b7c92e79139ca43160aca2f025a5bb1663c0ebd6817e",
+    "audits/spo2/clinical_demo/admissions.csv": "60ba61d103fb83011fa8f8262abc13d116b453b3017ce09a986050643ef49a9e",
+    "audits/spo2/clinical_demo/events.csv": "1342f1f78f06558dd032e5ddc76e3bd22622993c018edf360c1fc9db9044e835",
+    "audits/spo2/clinical_demo/stays.csv": "31213fd9a598bc5043c2b4a19417a390566d8c307dbf26098638d965bfa2f094",
+    "audits/spo2/linked_respiratory_context.csv": "509e44610790c1de37eb54c559c5ffe31b2331812f2a136d1faf1800e586fc71"
+  },
+  "outputs": {
+    "patient_admission_log.csv": {
+      "rows": 469,
+      "sha256": "b1ee6599287181475b4717b9e8ee2b609c9dac772db670c2b42eded0ebbad947"
+    },
+    "waveform_clinical_linkage.csv": {
+      "rows": 200,
+      "sha256": "28c566373d6cb6e89791f7465bb7a4ef79777fef11d9081ab1fce889aaf49ea0"
+    },
+    "linked_admission_days.csv": {
+      "rows": 49,
+      "sha256": "3ba66939cf514fa916d50f4b3b1e080d235356a39f507017ebaa4a36d81257ea"
+    },
+    "event_linkage_log.csv": {
+      "rows": 115,
+      "sha256": "d6b353c4f503984663b4697fd0067b439bfcbb278c163dddad438ba9937b267e"
+    },
+    "support_marker_windows.csv": {
+      "rows": 4,
+      "sha256": "bc934ab805ae90b90b49713b16fd9ed4e330648f065d3fcb10402d3e8ab9231f"
+    },
+    "longitudinal_signal_candidates.csv": {
+      "rows": 108,
+      "sha256": "3a9a5493c2e72648adb3e1f023d9ac988753bf8d9e2eefb3ffbe7778132d615c"
+    }
+  },
+  "script_sha256": "b1bf0beffbd7edbc1da63e6349869f8a1dfa619ae3d0acbd8e5450703834e963"
+}

@@ -1,0 +1,45 @@
+{
+  "source": "MIMIC-IV Waveform Database v0.1.0",
+  "observed_at_utc": "2026-11-28T05:25:10.230922+00:00",
+  "initial_failed_files": 5,
+  "initial_failure_type": "HTTP 503 Service Unavailable",
+  "recovery_method": "sequential 1 MiB HTTP 206 byte ranges; exact Content-Range and whole-file official SHA-256 checked",
+  "unresolved_failed_files": 0,
+  "recovered_files": [
+    {
+      "path": "waves/p156/p15651262/87121214/87121214n.csv.gz",
+      "initial_error": "HTTPError: HTTP Error 503: Service Unavailable",
+      "recovery_status": "official_sha256_verified",
+      "sha256": "fae3b4a85fbeab1ed46e946c7d8b355fd6499c5e8b37fb54dfeecb1666de3db4",
+      "size_bytes": 2668579
+    },
+    {
+      "path": "waves/p156/p15685201/83226324/83226324n.csv.gz",
+      "initial_error": "HTTPError: HTTP Error 503: Service Unavailable",
+      "recovery_status": "official_sha256_verified",
+      "sha256": "95a25451d7b2617a490fc67ffa803329b84894ab5e29f463986db5a72f3fd8b6",
+      "size_bytes": 604210
+    },
+    {
+      "path": "waves/p157/p15738617/84323120/84323120n.csv.gz",
+      "initial_error": "HTTPError: HTTP Error 503: Service Unavailable",
+      "recovery_status": "official_sha256_verified",
+      "sha256": "0e4f54aa6c9034c0c8a2cc61fcb09f699edf816c5699900defd37d482093c86e",
+      "size_bytes": 564196
+    },
+    {
+      "path": "waves/p165/p16547220/81902403/81902403n.csv.gz",
+      "initial_error": "HTTPError: HTTP Error 503: Service Unavailable",
+      "recovery_status": "official_sha256_verified",
+      "sha256": "76522f8519ea7a8a7b571ad20a6fb11d44b89a2938ca8a2ec1cfca5ec24e2989",
+      "size_bytes": 7367817
+    },
+    {
+      "path": "waves/p165/p16587972/86803944/86803944n.csv.gz",
+      "initial_error": "HTTPError: HTTP Error 503: Service Unavailable",
+      "recovery_status": "official_sha256_verified",
+      "sha256": "22748287597493fee24d1192949af6a17079bb1758a9ab5e8f47d06ca6b8963c",
+      "size_bytes": 17038642
+    }
+  ]
+}

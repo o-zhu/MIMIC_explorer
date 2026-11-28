@@ -1,0 +1,14 @@
+{
+  "scope": "Independent review of the 1083 finite SpO2 values >0 and <=100 outside master-header time bounds",
+  "affected_records": 40,
+  "records_with_pre_start_values": 36,
+  "records_with_post_end_values": 4,
+  "pre_start_valid_spo2_values": 1067,
+  "post_end_valid_spo2_values": 16,
+  "earliest_relative_time_seconds": -13059.811316979472,
+  "largest_post_end_offset_seconds": 4.866141102073016,
+  "treatment": "Excluded from all reported signal windows; retained as explicit per-record out_of_record_valid_spo2_count. Raw source files remain available and checksum verified.",
+  "interpretation": "Most excluded values are negative-clock numerics, sometimes sparse observations several hours before the waveform header start. This audit does not declare them physiologically invalid or change their timestamps. They require a separate source-boundary and clinical-alignment review before inclusion. The remaining 16 values are at most 4.87 seconds beyond header end.",
+  "reproduce": "For each record, parse master header counter_freq and sig_len/fs; read numeric time and SpO2 [%]; convert seconds=time/counter_freq; among finite values in (0, 100], count seconds<0 and seconds>=sig_len/fs.",
+  "primary_census_outputs_changed": false
+}

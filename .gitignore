@@ -19,3 +19,11 @@ __pycache__/
 !research/mimic3-spo2-eligibility/signal_candidates.csv
 !research/mimic3-spo2-eligibility/multiday_signal_candidates.csv
 !research/mimic3-spo2-eligibility/record_inventory.csv
+
+# Only the verified open-access census derivatives are versioned.
+!audits/spo2/*.csv
+!audits/spo2/clinical_demo/*.csv
+!audits/spo2/waveform/*.csv
+private-results/
+restricted-results/
+audits/spo2/waveform/six_hour_windows.csv

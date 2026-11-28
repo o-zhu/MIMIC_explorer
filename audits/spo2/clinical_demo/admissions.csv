@@ -1,0 +1,276 @@
+subject_id,hadm_id,admittime,dischtime,deathtime,admission_type,hospital_expire_flag,icu_stay_count,icu_stay_ids,spo2_unique_valid_timestamps,dense_qualified_hospital_days,sparse_qualified_hospital_days,two_consecutive_dense_hospital_days,two_consecutive_sparse_hospital_days,charted_spo2_source_scope,max_missing_minutes,longest_contiguous_minutes
+10000032,22595853,2180-05-06 22:23:00,2180-05-07 17:15:00,,URGENT,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,1132,0
+10000032,22841357,2180-06-26 18:27:00,2180-06-27 18:49:00,,EW EMER.,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,1462,0
+10000032,29079034,2180-07-23 12:35:00,2180-07-25 17:55:00,,EW EMER.,0,1,39553978,10,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,2634,1
+10000032,25742920,2180-08-05 23:44:00,2180-08-07 17:50:00,,EW EMER.,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,2526,0
+10001217,24597018,2157-11-18 22:56:00,2157-11-25 18:00:00,,EW EMER.,0,1,37067082,27,0,1,False,False,ICU chartevents only; ward gaps remain unobserved,5579,1
+10001217,27703517,2157-12-18 16:58:00,2157-12-24 14:55:00,,DIRECT EMER.,0,1,34592300,25,0,1,False,False,ICU chartevents only; ward gaps remain unobserved,5814,1
+10001725,25563031,2110-04-11 15:08:00,2110-04-14 15:00:00,,EW EMER.,0,1,31205490,31,0,1,False,False,ICU chartevents only; ward gaps remain unobserved,2459,1
+10002428,25797028,2155-07-14 19:15:00,2155-07-15 18:37:00,,EU OBSERVATION,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,1402,0
+10002428,28662225,2156-04-12 14:16:00,2156-04-29 16:26:00,,EW EMER.,0,2,33987268;38875437,374,0,12,False,True,ICU chartevents only; ward gaps remain unobserved,4225,7
+10002428,20321825,2156-04-30 20:35:00,2156-05-03 16:36:00,,EW EMER.,0,1,34807493,41,0,2,False,True,ICU chartevents only; ward gaps remain unobserved,1175,1
+10002428,23473524,2156-05-11 14:49:00,2156-05-22 14:16:00,,EW EMER.,0,1,35479615,267,0,10,False,True,ICU chartevents only; ward gaps remain unobserved,84,1
+10002428,28676446,2157-07-16 04:09:00,2157-07-18 16:49:00,,EU OBSERVATION,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,3640,0
+10002428,28295257,2160-04-14 12:30:00,2160-04-18 16:00:00,,OBSERVATION ADMIT,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,5970,0
+10002428,26549334,2160-07-15 23:37:00,2160-07-16 18:49:00,,EU OBSERVATION,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,1152,0
+10002495,24982426,2141-05-22 20:17:00,2141-05-29 17:41:00,,URGENT,0,1,36753294,153,0,5,False,True,ICU chartevents only; ward gaps remain unobserved,2680,1
+10002930,22380825,2193-08-05 06:18:00,2193-08-05 11:44:00,,EU OBSERVATION,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,326,0
+10002930,23688993,2193-08-05 11:45:00,2193-08-11 09:25:00,,DIRECT EMER.,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,8500,0
+10002930,25696644,2196-04-14 12:25:00,2196-04-17 15:28:00,,EW EMER.,0,1,37049133,26,0,1,False,False,ICU chartevents only; ward gaps remain unobserved,2967,1
+10002930,28477649,2197-04-07 06:56:00,2197-04-08 19:37:00,,EU OBSERVATION,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,2201,0
+10002930,28301173,2197-04-08 19:37:00,2197-04-15 12:01:00,,URGENT,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,9624,0
+10002930,25282382,2197-04-17 02:01:00,2197-04-17 09:48:00,,EU OBSERVATION,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,467,0
+10002930,25922998,2198-04-17 19:38:00,2198-04-22 16:02:00,,EW EMER.,0,1,35629889,16,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,6061,1
+10002930,22733922,2198-04-22 16:17:00,2198-05-04 13:20:00,,URGENT,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,17103,0
+10002930,23720373,2199-02-17 21:45:00,2199-02-19 13:38:00,,EU OBSERVATION,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,2393,0
+10002930,28697806,2200-06-05 05:43:00,2200-06-05 10:26:00,,EU OBSERVATION,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,283,0
+10002930,20846853,2201-02-12 16:58:00,2201-02-13 11:11:00,,EU OBSERVATION,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,1093,0
+10002930,20282368,2201-03-23 19:15:00,2201-03-26 14:24:00,,EU OBSERVATION,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,4029,0
+10003046,26048429,2154-01-02 07:15:00,2154-01-09 11:53:00,,SURGICAL SAME DAY ADMISSION,0,1,35514836,53,0,1,False,False,ICU chartevents only; ward gaps remain unobserved,7072,1
+10003400,26090619,2134-06-06 02:25:00,2134-06-07 15:05:00,,EW EMER.,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,2200,0
+10003400,29483621,2136-11-04 20:43:00,2136-11-12 17:40:00,,EW EMER.,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,11337,0
+10003400,26467376,2136-12-09 14:44:00,2136-12-15 16:00:00,,EW EMER.,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,8716,0
+10003400,27296885,2136-12-31 21:40:00,2137-01-03 17:05:00,,EW EMER.,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,4045,0
+10003400,22390287,2137-02-07 19:42:00,2137-02-18 18:30:00,,EW EMER.,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,15768,0
+10003400,20214994,2137-02-24 10:00:00,2137-03-19 15:45:00,,URGENT,0,1,32128372,329,0,12,False,True,ICU chartevents only; ward gaps remain unobserved,12704,2
+10003400,23559586,2137-08-04 00:07:00,2137-09-02 17:05:00,2137-09-02 17:05:00,URGENT,1,2,34577403;38383343,437,0,17,False,True,ICU chartevents only; ward gaps remain unobserved,9836,1
+10004235,24181354,2196-02-24 14:38:00,2196-03-04 14:02:00,,URGENT,0,1,34100191,120,0,5,False,True,ICU chartevents only; ward gaps remain unobserved,5701,1
+10004235,25970245,2196-06-14 08:30:00,2196-06-19 14:54:00,,SURGICAL SAME DAY ADMISSION,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,7584,0
+10004235,22187210,2196-06-20 21:11:00,2196-06-22 13:30:00,,DIRECT EMER.,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,2419,0
+10004422,21255400,2111-01-15 14:55:00,2111-01-25 15:00:00,,EW EMER.,0,1,32155744,154,0,4,False,True,ICU chartevents only; ward gaps remain unobserved,2903,2
+10004457,21039249,2140-09-17 13:41:00,2140-09-18 12:40:00,,AMBULATORY OBSERVATION,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,1379,0
+10004457,28723315,2141-08-12 16:02:00,2141-08-13 17:47:00,,EW EMER.,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,1545,0
+10004457,23251352,2141-12-17 11:00:00,2141-12-21 15:56:00,,SURGICAL SAME DAY ADMISSION,0,1,31494479,32,0,1,False,False,ICU chartevents only; ward gaps remain unobserved,4495,2
+10004457,21216581,2143-03-09 11:10:00,2143-03-10 11:35:00,,AMBULATORY OBSERVATION,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,1465,0
+10004457,28108313,2147-12-19 00:00:00,2147-12-21 16:10:00,,SURGICAL SAME DAY ADMISSION,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,3850,0
+10004457,25559382,2148-09-14 14:19:00,2148-09-15 12:45:00,,DIRECT OBSERVATION,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,1346,0
+10004720,22081550,2186-11-12 18:01:00,2186-11-17 18:30:00,2186-11-17 18:30:00,EW EMER.,1,1,35009126,147,0,5,False,True,ICU chartevents only; ward gaps remain unobserved,125,1
+10004733,27411876,2174-12-04 11:28:00,2174-12-27 14:00:00,,URGENT,0,1,39635619,273,0,8,False,True,ICU chartevents only; ward gaps remain unobserved,21539,1
+10005348,29496232,2128-09-05 08:30:00,2128-09-12 16:55:00,,ELECTIVE,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,10585,0
+10005348,29176490,2129-05-22 16:00:00,2129-05-23 11:30:00,,DIRECT OBSERVATION,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,1170,0
+10005348,25239799,2130-10-26 17:03:00,2130-11-02 16:00:00,,EW EMER.,0,1,34629895,62,0,1,False,False,ICU chartevents only; ward gaps remain unobserved,6059,1
+10005817,20626031,2132-12-12 01:43:00,2132-12-20 15:04:00,,URGENT,0,1,32604416,74,0,1,False,False,ICU chartevents only; ward gaps remain unobserved,5069,1
+10005817,28661809,2135-01-03 21:54:00,2135-01-19 18:36:00,2135-01-19 18:36:00,OBSERVATION ADMIT,1,1,31316840,425,0,15,False,True,ICU chartevents only; ward gaps remain unobserved,335,23
+10005866,26158160,2146-06-06 00:50:00,2146-06-09 16:45:00,,EW EMER.,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,5275,0
+10005866,27167814,2148-03-10 16:16:00,2148-03-21 18:30:00,,EW EMER.,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,15974,0
+10005866,22589518,2149-02-11 21:49:00,2149-02-14 16:45:00,,OBSERVATION ADMIT,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,4016,0
+10005866,23514107,2149-06-20 19:27:00,2149-06-25 15:55:00,,OBSERVATION ADMIT,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,6988,0
+10005866,26134779,2149-09-13 07:36:00,2149-09-19 18:00:00,,EW EMER.,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,9264,0
+10005866,21636229,2149-09-20 14:30:00,2149-09-26 15:05:00,,OBSERVATION ADMIT,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,8675,0
+10005866,20364112,2149-10-01 18:56:00,2149-10-25 18:50:00,,OBSERVATION ADMIT,0,1,34170353,57,0,2,False,True,ICU chartevents only; ward gaps remain unobserved,30409,1
+10005909,20199380,2144-10-28 23:20:00,2144-11-02 15:23:00,,OBSERVATION ADMIT,0,1,36496303,90,0,3,False,True,ICU chartevents only; ward gaps remain unobserved,1430,1
+10006053,22942076,2111-11-13 23:39:00,2111-11-15 17:20:00,2111-11-15 17:20:00,URGENT,1,2,32895909;34617352,42,0,1,False,False,ICU chartevents only; ward gaps remain unobserved,199,1
+10006580,24159665,2137-08-10 11:00:00,2137-08-15 13:25:00,,ELECTIVE,0,1,38329661,17,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,6144,1
+10007058,22954658,2167-11-07 19:05:00,2167-11-11 14:23:00,,EW EMER.,0,1,32506122,51,0,2,False,True,ICU chartevents only; ward gaps remain unobserved,2542,2
+10007795,28477357,2136-04-10 20:33:00,2136-05-02 16:35:00,,URGENT,0,1,31921355,25,0,1,False,False,ICU chartevents only; ward gaps remain unobserved,17134,1
+10007795,25135483,2136-05-04 20:20:00,2136-05-12 17:12:00,,URGENT,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,11332,0
+10007795,27962747,2136-07-24 17:15:00,2136-07-27 14:27:00,,DIRECT OBSERVATION,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,4152,0
+10007795,20285402,2136-08-04 22:16:00,2136-08-11 19:20:00,,EW EMER.,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,9904,0
+10007795,22051341,2136-09-22 20:51:00,2136-09-24 14:20:00,,EW EMER.,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,2489,0
+10007818,22987108,2146-06-10 16:37:00,2146-07-12 00:00:00,2146-07-12 20:50:00,DIRECT EMER.,1,1,32359580,484,0,19,False,True,ICU chartevents only; ward gaps remain unobserved,17013,1
+10007928,20338077,2129-04-05 22:56:00,2129-04-11 17:25:00,,EW EMER.,0,1,35128235,66,0,2,False,True,ICU chartevents only; ward gaps remain unobserved,4344,1
+10008287,22168393,2145-09-28 01:17:00,2145-10-02 13:35:00,,SURGICAL SAME DAY ADMISSION,0,1,33348260,28,0,1,False,False,ICU chartevents only; ward gaps remain unobserved,3694,1
+10008454,20291550,2110-11-30 06:31:00,2110-12-10 15:53:00,,EW EMER.,0,1,31959184,123,0,4,False,True,ICU chartevents only; ward gaps remain unobserved,7192,1
+10009035,28324362,2161-04-27 07:15:00,2161-05-01 13:45:00,,ELECTIVE,0,1,38507547,29,0,1,False,False,ICU chartevents only; ward gaps remain unobserved,4304,1
+10009049,22995465,2174-05-26 08:21:00,2174-05-31 14:15:00,,EW EMER.,0,1,35636875,31,0,1,False,False,ICU chartevents only; ward gaps remain unobserved,5774,1
+10009628,25926192,2153-09-17 17:08:00,2153-09-25 13:20:00,,URGENT,0,1,35258379,61,0,2,False,True,ICU chartevents only; ward gaps remain unobserved,5592,1
+10010471,21322534,2155-05-08 17:05:00,2155-05-10 18:55:00,,OBSERVATION ADMIT,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,2990,0
+10010471,29842315,2155-12-02 19:36:00,2155-12-07 15:30:00,2155-12-07 15:30:00,EW EMER.,1,1,32119961,123,0,4,False,True,ICU chartevents only; ward gaps remain unobserved,218,1
+10010867,22429197,2147-12-30 08:40:00,2148-01-11 17:55:00,,EW EMER.,0,1,39880770,234,0,9,False,True,ICU chartevents only; ward gaps remain unobserved,4374,2
+10010867,22950920,2148-01-25 22:58:00,2148-01-30 11:23:00,,OBSERVATION ADMIT,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,6505,0
+10010867,22196214,2148-03-07 23:30:00,2148-03-13 15:50:00,,OBSERVATION ADMIT,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,8180,0
+10011398,27505812,2146-12-15 07:15:00,2146-12-19 13:37:00,,SURGICAL SAME DAY ADMISSION,0,1,37648963,30,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,4536,1
+10012552,27089790,2140-03-22 17:18:00,2140-03-30 14:10:00,,URGENT,0,1,33383124,82,0,3,False,True,ICU chartevents only; ward gaps remain unobserved,4336,1
+10012853,26369609,2175-04-05 15:36:00,2175-04-10 16:55:00,,EW EMER.,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,7279,0
+10012853,22539296,2176-06-06 18:09:00,2176-06-08 18:30:00,,EW EMER.,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,2901,0
+10012853,22896692,2176-08-11 15:17:00,2176-08-11 17:35:00,,EU OBSERVATION,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,138,0
+10012853,27882036,2176-11-25 21:28:00,2176-12-03 15:24:00,,EW EMER.,0,1,31338022,91,0,3,False,True,ICU chartevents only; ward gaps remain unobserved,5483,1
+10012853,26739864,2177-02-11 07:15:00,2177-02-12 16:20:00,,DIRECT OBSERVATION,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,1985,0
+10012853,20457729,2177-11-03 09:30:00,2177-11-04 15:06:00,,DIRECT OBSERVATION,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,1776,0
+10013049,22675517,2114-06-20 10:15:00,2114-06-24 16:45:00,,ELECTIVE,0,1,35679826,36,0,1,False,False,ICU chartevents only; ward gaps remain unobserved,4604,1
+10014078,25809882,2166-08-21 23:09:00,2166-08-26 14:48:00,,EW EMER.,0,1,38907302,84,0,2,False,True,ICU chartevents only; ward gaps remain unobserved,3047,1
+10014354,22741225,2146-10-08 23:47:00,2146-10-12 18:20:00,,EW EMER.,0,1,37200209,22,0,1,False,False,ICU chartevents only; ward gaps remain unobserved,4159,1
+10014354,26722126,2146-11-09 01:53:00,2146-11-09 13:13:00,,EU OBSERVATION,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,680,0
+10014354,28335091,2147-04-26 16:44:00,2147-04-29 15:30:00,,URGENT,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,4246,0
+10014354,27494880,2147-06-04 00:42:00,2147-06-04 15:00:00,,EU OBSERVATION,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,858,0
+10014354,22502504,2147-09-12 05:06:00,2147-09-12 19:00:00,,EU OBSERVATION,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,834,0
+10014354,26013492,2147-11-14 22:12:00,2147-11-16 15:00:00,,EW EMER.,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,2448,0
+10014354,29780751,2147-11-26 00:39:00,2147-11-30 16:54:00,,OBSERVATION ADMIT,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,6735,0
+10014354,22508257,2148-05-10 23:29:00,2148-05-20 14:30:00,,OBSERVATION ADMIT,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,13861,0
+10014354,23132022,2148-06-24 15:22:00,2148-06-28 13:54:00,,OBSERVATION ADMIT,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,5672,0
+10014354,27487226,2148-06-30 01:09:00,2148-07-13 19:35:00,,URGENT,0,2,34600477;38017367,120,0,3,False,True,ICU chartevents only; ward gaps remain unobserved,8395,1
+10014354,27562275,2148-07-18 02:31:00,2148-07-20 17:47:00,,DIRECT EMER.,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,3796,0
+10014354,29600294,2148-08-14 22:57:00,2148-08-18 21:12:00,,OBSERVATION ADMIT,0,1,39864867,31,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,2046,1
+10014354,26486158,2148-08-22 15:18:00,2148-09-08 12:00:00,,OBSERVATION ADMIT,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,24282,0
+10014354,20900955,2149-03-04 23:14:00,2149-03-05 14:59:00,,EU OBSERVATION,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,945,0
+10014354,24096336,2149-06-19 22:54:00,2149-06-20 13:48:00,,EU OBSERVATION,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,894,0
+10014354,26173805,2149-09-17 22:54:00,2149-09-18 10:45:00,,EU OBSERVATION,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,711,0
+10014354,24980601,2150-02-04 20:12:00,2150-02-08 14:10:00,,OBSERVATION ADMIT,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,5398,0
+10014354,29757856,2150-04-10 02:40:00,2150-04-15 18:00:00,,EW EMER.,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,8120,0
+10014354,26228185,2150-04-30 20:19:00,2150-05-07 14:10:00,,OBSERVATION ADMIT,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,9711,0
+10014354,24357615,2150-05-09 16:09:00,2150-05-10 15:59:00,,EW EMER.,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,1430,0
+10014729,28889419,2125-02-27 07:15:00,2125-03-06 14:25:00,,SURGICAL SAME DAY ADMISSION,0,1,33558396,65,0,1,False,False,ICU chartevents only; ward gaps remain unobserved,6804,1
+10014729,23300884,2125-03-19 16:58:00,2125-03-28 13:37:00,,EW EMER.,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,12759,0
+10015272,27993466,2137-06-12 18:36:00,2137-06-18 15:45:00,,EW EMER.,0,1,37267577,48,0,2,False,True,ICU chartevents only; ward gaps remain unobserved,5502,1
+10015860,25085565,2186-09-15 16:12:00,2186-09-29 18:05:00,,EW EMER.,0,1,32496174,17,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,19264,1
+10015860,28236161,2187-09-15 18:49:00,2187-09-19 14:50:00,,EW EMER.,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,5521,0
+10015860,27670224,2187-12-14 15:48:00,2187-12-16 14:38:00,,EU OBSERVATION,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,2810,0
+10015860,28613200,2188-03-29 14:14:00,2188-04-02 16:30:00,,DIRECT EMER.,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,5896,0
+10015860,20854119,2188-08-06 00:49:00,2188-08-12 17:49:00,,EW EMER.,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,9660,0
+10015860,20790339,2189-05-23 02:14:00,2189-05-25 14:45:00,,EW EMER.,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,3631,0
+10015860,22607171,2190-05-15 08:16:00,2190-05-16 15:44:00,,EU OBSERVATION,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,1888,0
+10015860,22413744,2191-01-15 01:55:00,2191-01-30 17:09:00,,OBSERVATION ADMIT,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,22514,0
+10015860,24698912,2192-05-12 07:42:00,2192-05-27 18:50:00,,EW EMER.,0,1,36734659,19,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,21289,1
+10015860,25103777,2192-07-31 16:05:00,2192-08-06 16:37:00,,OBSERVATION ADMIT,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,8672,0
+10015860,26352758,2192-09-24 09:19:00,2192-09-28 19:52:00,,URGENT,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,6393,0
+10015860,22416954,2193-05-03 22:45:00,2193-05-05 02:13:00,,EU OBSERVATION,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,1648,0
+10015860,28196804,2193-11-23 19:15:00,2193-11-27 21:58:00,,OBSERVATION ADMIT,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,5923,0
+10015931,28157142,2176-11-14 18:02:00,2176-11-27 13:30:00,,OBSERVATION ADMIT,0,1,39544395,25,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,9869,2
+10015931,24420677,2176-12-16 23:31:00,2176-12-31 17:35:00,,OBSERVATION ADMIT,0,1,38137964,29,0,1,False,False,ICU chartevents only; ward gaps remain unobserved,11434,1
+10015931,22130791,2177-03-24 21:47:00,2177-03-29 14:15:00,2177-03-29 14:15:00,URGENT,1,1,37093652,156,0,4,False,True,ICU chartevents only; ward gaps remain unobserved,232,2
+10016150,29374560,2142-05-10 15:05:00,2142-05-15 19:49:00,,EW EMER.,0,1,33652203,6,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,7188,2
+10016742,29281842,2178-07-03 21:13:00,2178-07-08 20:20:00,,EW EMER.,0,1,37057036,122,0,4,False,True,ICU chartevents only; ward gaps remain unobserved,121,1
+10016742,28506150,2178-07-13 05:40:00,2178-07-16 02:00:00,,OBSERVATION ADMIT,0,1,32314488,65,0,2,False,True,ICU chartevents only; ward gaps remain unobserved,200,1
+10016742,27568122,2178-07-22 07:19:00,2178-07-25 16:30:00,,OBSERVATION ADMIT,0,1,30425410,83,0,3,False,True,ICU chartevents only; ward gaps remain unobserved,107,1
+10016810,20973395,2185-06-16 01:31:00,2185-06-21 15:55:00,,EW EMER.,0,1,35436337,66,0,2,False,True,ICU chartevents only; ward gaps remain unobserved,4554,1
+10017492,27672872,2114-03-19 20:05:00,2114-04-02 18:30:00,,EW EMER.,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,20065,0
+10017492,27417763,2116-06-26 18:25:00,2116-07-05 08:05:00,2116-07-05 08:05:00,EW EMER.,1,3,39543480;36035031;36871784,27,0,1,False,False,ICU chartevents only; ward gaps remain unobserved,10829,1
+10018081,21027282,2133-12-18 16:58:00,2134-01-12 11:00:00,,EW EMER.,0,1,37293400,366,0,14,False,True,ICU chartevents only; ward gaps remain unobserved,15659,2
+10018081,28861356,2134-08-02 07:15:00,2134-08-13 17:34:00,,SURGICAL SAME DAY ADMISSION,0,1,38333427,53,0,1,False,False,ICU chartevents only; ward gaps remain unobserved,8793,1
+10018081,23983182,2134-08-18 02:02:00,2134-08-23 19:35:00,,URGENT,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,8253,0
+10018081,25973915,2134-09-06 15:57:00,2134-09-18 15:50:00,,EW EMER.,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,17273,0
+10018328,26706939,2154-02-05 21:58:00,2154-02-09 15:15:00,,OBSERVATION ADMIT,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,5357,0
+10018328,23786647,2154-04-24 03:15:00,2154-05-03 14:00:00,,SURGICAL SAME DAY ADMISSION,0,1,31269608,183,0,6,False,True,ICU chartevents only; ward gaps remain unobserved,1439,1
+10018423,29366372,2167-05-03 21:24:00,2167-05-11 12:57:00,,EW EMER.,0,1,30665396,26,0,1,False,False,ICU chartevents only; ward gaps remain unobserved,6896,1
+10018501,28479513,2141-07-30 22:34:00,2141-08-05 18:06:00,,EW EMER.,0,1,35446858,57,0,2,False,True,ICU chartevents only; ward gaps remain unobserved,5525,2
+10018845,21101111,2184-10-08 02:28:00,2184-10-11 17:00:00,,EW EMER.,0,1,36427705,37,0,1,False,False,ICU chartevents only; ward gaps remain unobserved,2999,1
+10019003,28003918,2148-12-21 07:15:00,2148-12-24 17:10:00,,ELECTIVE,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,4915,0
+10019003,29279905,2153-03-27 23:25:00,2153-04-07 16:20:00,,EW EMER.,0,1,34107647,90,0,3,False,True,ICU chartevents only; ward gaps remain unobserved,10099,2
+10019003,27525946,2153-04-12 19:07:00,2153-04-20 17:09:00,,EW EMER.,0,1,35214014,71,0,3,False,True,ICU chartevents only; ward gaps remain unobserved,5588,1
+10019003,26529390,2155-05-17 00:02:00,2155-05-19 18:27:00,,DIRECT EMER.,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,3985,0
+10019003,25508812,2155-05-22 21:46:00,2155-05-30 03:30:00,,OBSERVATION ADMIT,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,10424,0
+10019003,26703331,2155-06-10 23:09:00,2155-06-15 16:30:00,,EW EMER.,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,6801,0
+10019003,21457723,2155-07-10 17:48:00,2155-07-18 16:59:00,,EW EMER.,0,1,35727289,103,0,3,False,True,ICU chartevents only; ward gaps remain unobserved,7378,2
+10019003,26226543,2155-10-17 18:01:00,2155-11-03 18:00:00,,ELECTIVE,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,24479,0
+10019172,21540783,2118-10-08 14:00:00,2118-10-11 20:15:00,,ELECTIVE,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,4695,0
+10019172,24997044,2118-11-15 14:00:00,2118-11-21 18:31:00,,ELECTIVE,0,1,32283063,90,0,3,False,True,ICU chartevents only; ward gaps remain unobserved,2790,1
+10019385,20297618,2180-02-15 20:28:00,2180-02-25 13:45:00,,URGENT,0,1,39268883,36,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,8072,1
+10019385,20611796,2180-03-04 01:16:00,2180-03-06 18:32:00,,OBSERVATION ADMIT,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,3916,0
+10019568,28710730,2120-01-30 21:07:00,2120-02-02 15:40:00,,EW EMER.,0,1,30876334,21,0,1,False,False,ICU chartevents only; ward gaps remain unobserved,2799,1
+10019777,27738145,2187-02-10 18:57:00,2187-02-27 13:22:00,,EW EMER.,0,1,34578020,167,0,7,False,True,ICU chartevents only; ward gaps remain unobserved,13821,1
+10019917,22585261,2182-01-07 23:25:00,2182-01-10 16:52:00,,URGENT,0,1,34324099,32,0,1,False,False,ICU chartevents only; ward gaps remain unobserved,2091,1
+10020187,24104168,2169-01-15 04:04:00,2169-01-24 17:20:00,,OBSERVATION ADMIT,0,1,37509585,114,0,4,False,True,ICU chartevents only; ward gaps remain unobserved,5959,2
+10020187,26842957,2170-02-24 00:00:00,2170-02-25 15:00:00,,SURGICAL SAME DAY ADMISSION,0,1,32554129,16,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,1104,1
+10020306,28778757,2129-10-29 08:00:00,2129-10-30 13:20:00,,AMBULATORY OBSERVATION,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,1760,0
+10020306,26332470,2133-05-05 05:43:00,2133-05-05 15:37:00,,EU OBSERVATION,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,594,0
+10020306,23052851,2135-01-15 20:55:00,2135-02-07 17:50:00,,OBSERVATION ADMIT,0,1,38540883,78,0,3,False,True,ICU chartevents only; ward gaps remain unobserved,19969,1
+10020640,27984218,2153-02-13 00:22:00,2153-02-20 13:52:00,,EW EMER.,0,1,30849778,63,0,2,False,True,ICU chartevents only; ward gaps remain unobserved,7191,1
+10020740,23831430,2150-03-11 15:34:00,2150-04-25 13:50:00,,URGENT,0,4,35026312;35044342;35889503;31077365,520,0,18,False,True,ICU chartevents only; ward gaps remain unobserved,30469,13
+10020740,25826145,2150-06-03 20:12:00,2150-06-07 15:05:00,,EW EMER.,0,1,32145159,34,0,1,False,False,ICU chartevents only; ward gaps remain unobserved,4024,1
+10020740,29820177,2150-07-09 22:09:00,2150-07-12 18:00:00,,DIRECT OBSERVATION,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,4071,0
+10020740,23199774,2150-09-15 14:09:00,2150-09-15 17:09:00,,EU OBSERVATION,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,180,0
+10020740,23143086,2151-01-15 15:25:00,2151-01-16 02:38:00,,EU OBSERVATION,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,673,0
+10020786,23488445,2189-06-09 12:45:00,2189-06-13 17:20:00,,URGENT,0,1,33683112,37,0,1,False,False,ICU chartevents only; ward gaps remain unobserved,4039,2
+10020944,29974575,2131-02-27 15:34:00,2131-03-13 17:01:00,,EW EMER.,0,1,30757476,221,0,9,False,True,ICU chartevents only; ward gaps remain unobserved,7200,1
+10021118,24490144,2161-11-15 20:10:00,2161-11-23 16:00:00,,URGENT,0,1,36558922,34,0,1,False,False,ICU chartevents only; ward gaps remain unobserved,5312,1
+10021312,25020332,2113-08-16 00:32:00,2113-08-18 17:35:00,,URGENT,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,3903,0
+10021312,28829452,2113-09-12 14:42:00,2113-09-20 18:40:00,,URGENT,0,1,37507305,25,0,1,False,False,ICU chartevents only; ward gaps remain unobserved,7659,1
+10021487,28998349,2116-12-03 00:23:00,2116-12-28 13:19:00,,EW EMER.,0,1,38197705,409,0,15,False,True,ICU chartevents only; ward gaps remain unobserved,14178,1
+10021487,26321862,2117-01-28 00:19:00,2117-02-05 15:40:00,,EW EMER.,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,12441,0
+10021487,27660781,2117-03-03 15:59:00,2117-03-27 16:40:00,,DIRECT EMER.,0,1,35065627,44,0,1,False,False,ICU chartevents only; ward gaps remain unobserved,25959,1
+10021487,20429160,2117-07-16 07:15:00,2117-07-25 12:34:00,,ELECTIVE,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,13279,0
+10021487,27112038,2117-10-25 22:22:00,2117-10-29 14:40:00,,EW EMER.,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,5298,0
+10021487,21928381,2117-12-03 17:07:00,2117-12-06 17:30:00,,EW EMER.,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,4343,0
+10021666,22756440,2172-03-12 23:47:00,2172-03-23 15:40:00,,EW EMER.,0,1,35475449,18,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,14379,1
+10021938,23112364,2181-10-13 01:48:00,2181-10-14 17:40:00,,EW EMER.,0,1,39492446,33,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,389,1
+10021938,27154822,2181-10-25 10:44:00,2181-10-27 15:30:00,,EW EMER.,0,1,33083787,34,0,1,False,False,ICU chartevents only; ward gaps remain unobserved,1169,1
+10022017,22342963,2189-09-10 00:00:00,2189-09-16 15:00:00,,SURGICAL SAME DAY ADMISSION,0,1,39497668,125,0,4,False,True,ICU chartevents only; ward gaps remain unobserved,2579,2
+10022041,28909879,2187-05-18 17:08:00,2187-05-23 17:20:00,,EW EMER.,0,1,30913302,53,0,2,False,True,ICU chartevents only; ward gaps remain unobserved,4459,1
+10022281,29642388,2125-06-17 04:11:00,2125-06-19 15:25:00,,EW EMER.,0,1,30585761,29,0,1,False,False,ICU chartevents only; ward gaps remain unobserved,1644,1
+10022880,27708593,2177-03-12 07:15:00,2177-03-19 14:25:00,,SURGICAL SAME DAY ADMISSION,0,1,39623478,20,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,5304,1
+10023117,29839885,2170-10-08 07:15:00,2170-10-09 16:30:00,,SURGICAL SAME DAY ADMISSION,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,1995,0
+10023117,28872262,2171-11-07 21:37:00,2171-11-22 15:30:00,,EW EMER.,0,1,30057454,151,0,4,False,True,ICU chartevents only; ward gaps remain unobserved,9409,2
+10023117,29858644,2173-04-16 22:15:00,2173-04-20 16:40:00,,EW EMER.,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,5425,0
+10023117,24244087,2174-06-07 23:25:00,2174-06-12 15:55:00,,URGENT,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,6750,0
+10023117,28887654,2174-12-16 13:25:00,2174-12-20 10:27:00,,DIRECT EMER.,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,5582,0
+10023117,21133938,2175-03-20 23:29:00,2175-03-29 16:00:00,,OBSERVATION ADMIT,0,1,38554095,175,0,6,False,True,ICU chartevents only; ward gaps remain unobserved,2819,1
+10023117,21607814,2175-07-06 15:57:00,2175-07-20 00:00:00,2175-07-20 22:50:00,OBSERVATION ADMIT,1,1,30955999,289,0,10,False,True,ICU chartevents only; ward gaps remain unobserved,2523,6
+10023239,29295881,2137-06-19 17:35:00,2137-06-22 14:57:00,,EW EMER.,0,1,33846653,46,0,2,False,True,ICU chartevents only; ward gaps remain unobserved,836,1
+10023239,21759936,2140-10-03 09:06:00,2140-10-08 15:28:00,,EW EMER.,0,1,35024147,57,0,2,False,True,ICU chartevents only; ward gaps remain unobserved,4227,2
+10023239,28984460,2140-10-22 22:04:00,2140-10-23 17:01:00,,EU OBSERVATION,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,1137,0
+10023771,20044587,2113-08-25 07:15:00,2113-08-30 14:15:00,,ELECTIVE,0,1,33177122,78,0,1,False,False,ICU chartevents only; ward gaps remain unobserved,4214,2
+10024043,25561728,2117-02-03 20:10:00,2117-02-04 11:53:00,,EU OBSERVATION,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,943,0
+10024043,24717014,2117-04-11 20:46:00,2117-04-16 18:55:00,,EW EMER.,0,1,32374504,64,0,2,False,True,ICU chartevents only; ward gaps remain unobserved,3174,1
+10025463,27327816,2136-10-31 07:15:00,2136-11-02 16:50:00,,DIRECT EMER.,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,3455,0
+10025463,24470193,2137-10-08 21:20:00,2137-10-09 15:30:00,2137-10-09 15:30:00,EW EMER.,1,1,38275267,14,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,344,1
+10025612,23403708,2125-09-25 07:15:00,2125-10-03 12:24:00,,SURGICAL SAME DAY ADMISSION,0,1,32587226,170,0,4,False,True,ICU chartevents only; ward gaps remain unobserved,3983,2
+10026255,20437651,2200-09-17 22:53:00,2200-09-29 18:25:00,,EW EMER.,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,17012,0
+10026255,22059910,2201-07-07 18:15:00,2201-07-13 23:27:00,2201-07-13 23:27:00,EW EMER.,1,2,31248398;38229329,45,0,1,False,False,ICU chartevents only; ward gaps remain unobserved,3806,2
+10026354,24547356,2119-10-26 07:11:00,2119-11-06 12:30:00,,URGENT,0,1,36091287,31,0,1,False,False,ICU chartevents only; ward gaps remain unobserved,14309,1
+10026406,25260176,2129-01-03 15:55:00,2129-01-05 14:10:00,,EW EMER.,0,1,30864406,10,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,2105,1
+10026406,25166559,2133-03-01 19:30:00,2133-03-04 17:05:00,,EU OBSERVATION,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,4175,0
+10027445,26275841,2142-07-31 00:32:00,2142-08-09 17:30:00,,EW EMER.,0,1,34499716,92,0,3,False,True,ICU chartevents only; ward gaps remain unobserved,8549,1
+10027445,29163082,2142-08-27 21:05:00,2142-09-05 17:33:00,,URGENT,0,1,36084484,34,0,1,False,False,ICU chartevents only; ward gaps remain unobserved,7172,1
+10027445,27488741,2145-12-08 19:47:00,2145-12-19 14:36:00,,URGENT,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,15529,0
+10027602,28166872,2201-10-30 12:05:00,2201-11-20 14:45:00,,EW EMER.,0,1,32391858,322,0,13,False,True,ICU chartevents only; ward gaps remain unobserved,11324,9
+10027602,21477991,2201-12-11 12:00:00,2201-12-17 13:45:00,,SURGICAL SAME DAY ADMISSION,0,1,32453351,53,0,1,False,False,ICU chartevents only; ward gaps remain unobserved,5564,2
+10029291,22205327,2123-02-20 01:59:00,2123-03-10 15:30:00,,EW EMER.,0,2,36059427;35146796,320,0,13,False,True,ICU chartevents only; ward gaps remain unobserved,8177,1
+10029484,20764029,2160-11-08 04:16:00,2160-11-11 11:40:00,,EW EMER.,0,1,35396193,17,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,3819,1
+10031404,21606243,2113-08-04 18:46:00,2113-08-06 20:57:00,,URGENT,0,1,35544374,22,0,1,False,False,ICU chartevents only; ward gaps remain unobserved,1316,1
+10031757,28477280,2137-10-12 22:43:00,2137-10-24 17:30:00,,DIRECT EMER.,0,2,30458995;33244906,96,0,3,False,True,ICU chartevents only; ward gaps remain unobserved,9869,1
+10032725,25177949,2143-02-17 14:20:00,2143-03-16 17:15:00,,EW EMER.,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,39055,0
+10032725,20611640,2143-03-22 04:59:00,2143-03-25 13:00:00,,EW EMER.,0,1,30101877,77,0,3,False,True,ICU chartevents only; ward gaps remain unobserved,133,1
+10035185,22580999,2120-05-12 12:53:00,2120-05-17 16:00:00,,URGENT,0,1,39084876,30,0,1,False,False,ICU chartevents only; ward gaps remain unobserved,4319,2
+10035631,29462354,2112-09-17 19:13:00,2112-10-17 01:41:00,,DIRECT EMER.,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,42148,0
+10035631,24912093,2112-10-22 00:00:00,2112-10-28 12:16:00,,ELECTIVE,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,9376,0
+10035631,22732862,2112-11-10 15:55:00,2112-11-20 16:20:00,,DIRECT EMER.,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,14425,0
+10035631,20385771,2112-12-04 00:00:00,2112-12-27 16:24:00,,ELECTIVE,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,34104,0
+10035631,29654498,2113-07-17 17:15:00,2113-07-18 14:55:00,,AMBULATORY OBSERVATION,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,1300,0
+10035631,27496788,2113-08-26 17:07:00,2113-08-29 15:18:00,,DIRECT EMER.,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,4211,0
+10035631,21476294,2115-11-08 13:54:00,2115-12-08 17:31:00,,OBSERVATION ADMIT,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,43417,0
+10035631,21599196,2116-02-13 11:17:00,2116-02-15 17:09:00,,DIRECT EMER.,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,3232,0
+10035631,29276678,2116-02-27 20:55:00,2116-03-12 07:45:00,2116-03-12 07:45:00,OBSERVATION ADMIT,1,1,30932571,368,0,10,False,True,ICU chartevents only; ward gaps remain unobserved,3104,2
+10036156,28019404,2157-07-01 04:52:00,2157-07-03 15:08:00,,URGENT,0,1,38587181,33,0,1,False,False,ICU chartevents only; ward gaps remain unobserved,1567,1
+10037861,24256866,2115-10-09 20:28:00,2115-10-18 16:50:00,,URGENT,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,12742,0
+10037861,24540843,2117-03-14 16:34:00,2117-03-24 00:01:00,2117-03-24 23:08:00,EW EMER.,1,1,34531557,230,0,9,False,True,ICU chartevents only; ward gaps remain unobserved,254,1
+10037928,28543425,2175-10-26 01:31:00,2175-10-26 12:48:00,,EU OBSERVATION,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,677,0
+10037928,22490490,2177-07-14 16:55:00,2177-07-24 13:33:00,,EW EMER.,0,1,31552399,19,0,1,False,False,ICU chartevents only; ward gaps remain unobserved,12932,1
+10037928,20192635,2177-09-04 12:05:00,2177-09-07 16:10:00,,EW EMER.,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,4565,0
+10037928,22326517,2177-12-21 20:47:00,2177-12-23 17:45:00,,EW EMER.,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,2698,0
+10037928,24225421,2178-09-28 23:05:00,2178-10-02 17:13:00,,EW EMER.,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,5408,0
+10037928,24656677,2178-12-21 05:30:00,2178-12-26 18:35:00,,EW EMER.,0,1,39804682,19,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,6814,1
+10037928,23721604,2179-03-27 18:27:00,2179-04-04 19:40:00,,EW EMER.,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,11593,0
+10037928,29802992,2179-07-25 00:06:00,2179-07-28 15:54:00,,EW EMER.,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,5268,0
+10037928,24885579,2182-04-29 04:29:00,2182-05-03 17:20:00,,OBSERVATION ADMIT,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,6531,0
+10037928,22228639,2183-08-04 04:04:00,2183-08-04 16:07:00,,EU OBSERVATION,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,723,0
+10037975,27617929,2185-01-17 19:11:00,2185-01-22 14:25:00,2185-01-22 14:25:00,URGENT,1,1,39061571,120,0,4,False,True,ICU chartevents only; ward gaps remain unobserved,74,1
+10038081,20755971,2115-09-27 20:40:00,2115-10-12 00:00:00,2115-10-12 22:20:00,URGENT,1,1,38430513,87,0,2,False,True,ICU chartevents only; ward gaps remain unobserved,16659,1
+10038933,25129047,2148-09-10 12:09:00,2148-09-23 12:18:00,,EW EMER.,0,1,32166508,135,0,5,False,True,ICU chartevents only; ward gaps remain unobserved,10997,2
+10038992,22797747,2185-11-02 18:26:00,2185-11-08 16:22:00,,URGENT,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,8516,0
+10038992,24745425,2187-07-29 01:05:00,2187-08-03 17:02:00,,SURGICAL SAME DAY ADMISSION,0,1,37127068,34,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,6001,1
+10038999,27189241,2131-05-22 21:49:00,2131-06-04 13:43:00,,OBSERVATION ADMIT,0,1,39711498,213,0,8,False,True,ICU chartevents only; ward gaps remain unobserved,5622,1
+10038999,29026789,2132-05-17 23:32:00,2132-05-23 13:01:00,,EW EMER.,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,8009,0
+10039708,20572787,2138-10-30 23:30:00,2138-11-06 23:30:00,,EW EMER.,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,10080,0
+10039708,28258130,2140-01-23 16:19:00,2140-02-26 18:15:00,,EW EMER.,0,1,33281088,644,0,16,False,True,ICU chartevents only; ward gaps remain unobserved,25814,1
+10039708,23819016,2140-06-18 00:22:00,2140-06-22 17:40:00,,OBSERVATION ADMIT,0,1,38559363,43,0,2,False,True,ICU chartevents only; ward gaps remain unobserved,4179,1
+10039708,26793610,2140-09-25 04:17:00,2140-09-26 17:40:00,,OBSERVATION ADMIT,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,2243,0
+10039708,25864431,2142-03-26 06:08:00,2142-04-11 21:00:00,,URGENT,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,23932,0
+10039708,22999601,2142-05-15 17:14:00,2142-05-15 18:21:00,,DIRECT OBSERVATION,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,67,0
+10039708,27504040,2142-07-06 09:08:00,2142-07-07 16:40:00,,EU OBSERVATION,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,1892,0
+10039708,24928679,2143-09-19 18:36:00,2143-09-22 23:00:00,,OBSERVATION ADMIT,0,1,37323533,20,0,1,False,False,ICU chartevents only; ward gaps remain unobserved,3299,1
+10039708,20093566,2143-09-26 18:24:00,2143-09-30 20:00:00,,OBSERVATION ADMIT,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,5856,0
+10039708,29488258,2144-01-19 12:07:00,2144-01-21 21:20:00,,OBSERVATION ADMIT,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,3433,0
+10039831,26924951,2115-12-28 07:15:00,2116-01-02 14:34:00,,SURGICAL SAME DAY ADMISSION,0,1,39142259,37,0,1,False,False,ICU chartevents only; ward gaps remain unobserved,4653,1
+10039997,24294180,2134-09-07 12:00:00,2134-09-11 13:10:00,,SURGICAL SAME DAY ADMISSION,0,1,36893762,32,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,3849,1
+10039997,21390688,2135-11-07 02:42:00,2135-11-07 06:27:00,,EU OBSERVATION,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,225,0
+10039997,22484749,2137-03-15 22:08:00,2137-03-18 16:34:00,,OBSERVATION ADMIT,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,3986,0
+10040025,27125816,2143-03-18 12:34:00,2143-03-19 12:00:00,,AMBULATORY OBSERVATION,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,1406,0
+10040025,25172300,2145-07-03 23:46:00,2145-07-05 13:57:00,,EW EMER.,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,2291,0
+10040025,27553957,2145-07-24 19:00:00,2145-07-31 14:12:00,,EW EMER.,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,9792,0
+10040025,25384176,2145-10-19 23:48:00,2145-10-24 14:20:00,,EW EMER.,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,6632,0
+10040025,21791856,2147-06-16 22:00:00,2147-06-22 16:15:00,,OBSERVATION ADMIT,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,8295,0
+10040025,22251969,2147-08-03 02:58:00,2147-08-06 16:50:00,,OBSERVATION ADMIT,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,5152,0
+10040025,27876215,2147-11-09 08:02:00,2147-11-14 18:53:00,,EW EMER.,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,7851,0
+10040025,27259207,2147-12-04 20:48:00,2147-12-18 16:43:00,,OBSERVATION ADMIT,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,19915,0
+10040025,25933959,2147-12-29 19:36:00,2148-01-09 17:38:00,,ELECTIVE,0,0,,0,0,0,False,False,ICU chartevents only; ward gaps remain unobserved,15722,0
+10040025,27996267,2148-01-23 12:18:00,2148-02-04 20:51:00,,OBSERVATION ADMIT,0,1,36107367,190,0,6,False,True,ICU chartevents only; ward gaps remain unobserved,7490,2

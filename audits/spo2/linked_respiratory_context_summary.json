@@ -1,0 +1,958 @@
+{
+  "clinical_dataset": "mimic-iv-demo-2.2",
+  "waveform_release": "mimic4wdb-0.1.0",
+  "scope": "selected charted support markers in exact subject/admission/time-overlapping ICU stays",
+  "linked_admissions": 4,
+  "rows": 54,
+  "marker_counts": {
+    "documented_oxygen_delivery_device_not_oxygen_dose": 8,
+    "documented_device_category_none_not_room_air_physiology": 42,
+    "documented_noninvasive_positive_pressure_device": 4
+  },
+  "admissions": [
+    {
+      "subject_id": "10014354",
+      "hadm_id": "29600294",
+      "verified_icu_stay_ids": [
+        "39864867"
+      ],
+      "linked_waveform_record_ids": [
+        "81739927"
+      ],
+      "selected_chart_rows": 8,
+      "marker_counts": {
+        "documented_oxygen_delivery_device_not_oxygen_dose": 1,
+        "documented_device_category_none_not_room_air_physiology": 7
+      },
+      "source_device_values": {
+        "Nasal cannula": 1,
+        "None": 7
+      },
+      "selected_respiratory_procedure_counts": {},
+      "absence_of_selected_procedure_rows_does_not_establish_no_ventilation": true
+    },
+    {
+      "subject_id": "10019003",
+      "hadm_id": "21457723",
+      "verified_icu_stay_ids": [
+        "35727289"
+      ],
+      "linked_waveform_record_ids": [
+        "87033314"
+      ],
+      "selected_chart_rows": 15,
+      "marker_counts": {
+        "documented_device_category_none_not_room_air_physiology": 15
+      },
+      "source_device_values": {
+        "None": 15
+      },
+      "selected_respiratory_procedure_counts": {},
+      "absence_of_selected_procedure_rows_does_not_establish_no_ventilation": true
+    },
+    {
+      "subject_id": "10020306",
+      "hadm_id": "23052851",
+      "verified_icu_stay_ids": [
+        "38540883"
+      ],
+      "linked_waveform_record_ids": [
+        "83404654"
+      ],
+      "selected_chart_rows": 25,
+      "marker_counts": {
+        "documented_oxygen_delivery_device_not_oxygen_dose": 7,
+        "documented_noninvasive_positive_pressure_device": 4,
+        "documented_device_category_none_not_room_air_physiology": 14
+      },
+      "source_device_values": {
+        "Nasal cannula": 7,
+        "Bipap mask": 4,
+        "None": 14
+      },
+      "selected_respiratory_procedure_counts": {},
+      "absence_of_selected_procedure_rows_does_not_establish_no_ventilation": true
+    },
+    {
+      "subject_id": "10039708",
+      "hadm_id": "24928679",
+      "verified_icu_stay_ids": [
+        "37323533"
+      ],
+      "linked_waveform_record_ids": [
+        "83411188",
+        "85583557"
+      ],
+      "selected_chart_rows": 6,
+      "marker_counts": {
+        "documented_device_category_none_not_room_air_physiology": 6
+      },
+      "source_device_values": {
+        "None": 6
+      },
+      "selected_respiratory_procedure_counts": {},
+      "absence_of_selected_procedure_rows_does_not_establish_no_ventilation": true
+    }
+  ],
+  "audit": {
+    "chartevents_rows_scanned": 668862,
+    "selected_rows_in_linked_admissions": 54
+  },
+  "selected_chart_dictionary_items": {
+    "220339": {
+      "itemid": "220339",
+      "label": "PEEP set",
+      "abbreviation": "PEEP set",
+      "linksto": "chartevents",
+      "category": "Respiratory",
+      "unitname": "cmH2O",
+      "param_type": "Numeric",
+      "lownormalvalue": "",
+      "highnormalvalue": ""
+    },
+    "222871": {
+      "itemid": "222871",
+      "label": "Mallampati classification (Intubation)",
+      "abbreviation": "Mallampati classification (Intubation)",
+      "linksto": "chartevents",
+      "category": "Intubation",
+      "unitname": "",
+      "param_type": "Text",
+      "lownormalvalue": "",
+      "highnormalvalue": ""
+    },
+    "223059": {
+      "itemid": "223059",
+      "label": "Intubation - Details",
+      "abbreviation": "Intubation - Details",
+      "linksto": "chartevents",
+      "category": "Respiratory",
+      "unitname": "",
+      "param_type": "Text",
+      "lownormalvalue": "",
+      "highnormalvalue": ""
+    },
+    "223836": {
+      "itemid": "223836",
+      "label": "Airway Type",
+      "abbreviation": "Airway Type",
+      "linksto": "chartevents",
+      "category": "Respiratory",
+      "unitname": "",
+      "param_type": "Text",
+      "lownormalvalue": "",
+      "highnormalvalue": ""
+    },
+    "223848": {
+      "itemid": "223848",
+      "label": "Ventilator Type",
+      "abbreviation": "Ventilator Type",
+      "linksto": "chartevents",
+      "category": "Respiratory",
+      "unitname": "",
+      "param_type": "Text",
+      "lownormalvalue": "",
+      "highnormalvalue": ""
+    },
+    "223849": {
+      "itemid": "223849",
+      "label": "Ventilator Mode",
+      "abbreviation": "Ventilator Mode",
+      "linksto": "chartevents",
+      "category": "Respiratory",
+      "unitname": "",
+      "param_type": "Text",
+      "lownormalvalue": "",
+      "highnormalvalue": ""
+    },
+    "224684": {
+      "itemid": "224684",
+      "label": "Tidal Volume (set)",
+      "abbreviation": "Tidal Volume (set)",
+      "linksto": "chartevents",
+      "category": "Respiratory",
+      "unitname": "mL",
+      "param_type": "Numeric",
+      "lownormalvalue": "299",
+      "highnormalvalue": "750"
+    },
+    "224685": {
+      "itemid": "224685",
+      "label": "Tidal Volume (observed)",
+      "abbreviation": "Tidal Volume (observed)",
+      "linksto": "chartevents",
+      "category": "Respiratory",
+      "unitname": "mL",
+      "param_type": "Numeric",
+      "lownormalvalue": "299",
+      "highnormalvalue": "750"
+    },
+    "224686": {
+      "itemid": "224686",
+      "label": "Tidal Volume (spontaneous)",
+      "abbreviation": "Tidal Volume (spontaneous)",
+      "linksto": "chartevents",
+      "category": "Respiratory",
+      "unitname": "mL",
+      "param_type": "Numeric",
+      "lownormalvalue": "299",
+      "highnormalvalue": "750"
+    },
+    "224699": {
+      "itemid": "224699",
+      "label": "ZAuto Peep Level",
+      "abbreviation": "ZAuto Peep Level",
+      "linksto": "chartevents",
+      "category": "Respiratory",
+      "unitname": "cmH2O",
+      "param_type": "Numeric",
+      "lownormalvalue": "",
+      "highnormalvalue": ""
+    },
+    "224700": {
+      "itemid": "224700",
+      "label": "Total PEEP Level",
+      "abbreviation": "Total PEEP Level",
+      "linksto": "chartevents",
+      "category": "Respiratory",
+      "unitname": "cmH2O",
+      "param_type": "Numeric",
+      "lownormalvalue": "",
+      "highnormalvalue": ""
+    },
+    "225267": {
+      "itemid": "225267",
+      "label": "Difficult to Intubate",
+      "abbreviation": "Difficult to Intubate",
+      "linksto": "chartevents",
+      "category": "Intubation",
+      "unitname": "",
+      "param_type": "Checkbox",
+      "lownormalvalue": "",
+      "highnormalvalue": ""
+    },
+    "225271": {
+      "itemid": "225271",
+      "label": "Induction/Drugs/Doses (Intubation)",
+      "abbreviation": "Induction/Drugs/Doses (Intubation)",
+      "linksto": "chartevents",
+      "category": "Intubation",
+      "unitname": "",
+      "param_type": "Text",
+      "lownormalvalue": "",
+      "highnormalvalue": ""
+    },
+    "225291": {
+      "itemid": "225291",
+      "label": "Indication (Intubation)",
+      "abbreviation": "Indication (Intubation)",
+      "linksto": "chartevents",
+      "category": "Intubation",
+      "unitname": "",
+      "param_type": "Text",
+      "lownormalvalue": "",
+      "highnormalvalue": ""
+    },
+    "225292": {
+      "itemid": "225292",
+      "label": "Unable to complete Airway Assessment (Intubation)",
+      "abbreviation": "Unable to complete Airway (Intubation)",
+      "linksto": "chartevents",
+      "category": "Intubation",
+      "unitname": "",
+      "param_type": "Checkbox",
+      "lownormalvalue": "",
+      "highnormalvalue": ""
+    },
+    "225294": {
+      "itemid": "225294",
+      "label": "Mouth Opening (Intubation)",
+      "abbreviation": "Mouth Opening (Intubation)",
+      "linksto": "chartevents",
+      "category": "Intubation",
+      "unitname": "",
+      "param_type": "Text",
+      "lownormalvalue": "",
+      "highnormalvalue": ""
+    },
+    "225295": {
+      "itemid": "225295",
+      "label": "Thyromental Distance (Intubation)",
+      "abbreviation": "Thyromental Distance (Intubation)",
+      "linksto": "chartevents",
+      "category": "Intubation",
+      "unitname": "",
+      "param_type": "Text",
+      "lownormalvalue": "",
+      "highnormalvalue": ""
+    },
+    "225296": {
+      "itemid": "225296",
+      "label": "Mandibular Prognatism (Intubation)",
+      "abbreviation": "Mandibular Prognatism (Intubation)",
+      "linksto": "chartevents",
+      "category": "Intubation",
+      "unitname": "",
+      "param_type": "Text",
+      "lownormalvalue": "",
+      "highnormalvalue": ""
+    },
+    "225297": {
+      "itemid": "225297",
+      "label": "Teeth/Dentition (Intubation)",
+      "abbreviation": "Teeth/Dentition (Intubation)",
+      "linksto": "chartevents",
+      "category": "Intubation",
+      "unitname": "",
+      "param_type": "Text",
+      "lownormalvalue": "",
+      "highnormalvalue": ""
+    },
+    "225298": {
+      "itemid": "225298",
+      "label": "Neck ROM (Intubation)",
+      "abbreviation": "Neck ROM (Intubation)",
+      "linksto": "chartevents",
+      "category": "Intubation",
+      "unitname": "",
+      "param_type": "Text",
+      "lownormalvalue": "",
+      "highnormalvalue": ""
+    },
+    "225300": {
+      "itemid": "225300",
+      "label": "No Drugs Administered (Intubation)",
+      "abbreviation": "No Drugs Administered (Intubation)",
+      "linksto": "chartevents",
+      "category": "Intubation",
+      "unitname": "",
+      "param_type": "Checkbox",
+      "lownormalvalue": "",
+      "highnormalvalue": ""
+    },
+    "225301": {
+      "itemid": "225301",
+      "label": "RSI (Intubation)",
+      "abbreviation": "RSI (Intubation)",
+      "linksto": "chartevents",
+      "category": "Intubation",
+      "unitname": "",
+      "param_type": "Checkbox",
+      "lownormalvalue": "",
+      "highnormalvalue": ""
+    },
+    "225302": {
+      "itemid": "225302",
+      "label": "Pre-Oxygentated (Intubation)",
+      "abbreviation": "Pre-Oxygentated (Intubation)",
+      "linksto": "chartevents",
+      "category": "Intubation",
+      "unitname": "",
+      "param_type": "Checkbox",
+      "lownormalvalue": "",
+      "highnormalvalue": ""
+    },
+    "225303": {
+      "itemid": "225303",
+      "label": "Mask Ventilation (Intubation)",
+      "abbreviation": "Mask Ventilation (Intubation)",
+      "linksto": "chartevents",
+      "category": "Intubation",
+      "unitname": "",
+      "param_type": "Text",
+      "lownormalvalue": "",
+      "highnormalvalue": ""
+    },
+    "225304": {
+      "itemid": "225304",
+      "label": "Blade / Equipment (Intubation)",
+      "abbreviation": "Blade / Equipment (Intubation)",
+      "linksto": "chartevents",
+      "category": "Intubation",
+      "unitname": "",
+      "param_type": "Text",
+      "lownormalvalue": "",
+      "highnormalvalue": ""
+    },
+    "225306": {
+      "itemid": "225306",
+      "label": "Number of Attempts (Intubation)",
+      "abbreviation": "Number of Attempts (Intubation)",
+      "linksto": "chartevents",
+      "category": "Intubation",
+      "unitname": "",
+      "param_type": "Text",
+      "lownormalvalue": "",
+      "highnormalvalue": ""
+    },
+    "225585": {
+      "itemid": "225585",
+      "label": "ETT Depth (Intubation)",
+      "abbreviation": "ETT Depth (Intubation)",
+      "linksto": "chartevents",
+      "category": "Intubation",
+      "unitname": "",
+      "param_type": "Text",
+      "lownormalvalue": "",
+      "highnormalvalue": ""
+    },
+    "225586": {
+      "itemid": "225586",
+      "label": "Stylette (Intubation)",
+      "abbreviation": "Stylette (Intubation)",
+      "linksto": "chartevents",
+      "category": "Intubation",
+      "unitname": "",
+      "param_type": "Checkbox",
+      "lownormalvalue": "",
+      "highnormalvalue": ""
+    },
+    "225587": {
+      "itemid": "225587",
+      "label": "Bougie (Intubation)",
+      "abbreviation": "Bougie (Intubation)",
+      "linksto": "chartevents",
+      "category": "Intubation",
+      "unitname": "",
+      "param_type": "Checkbox",
+      "lownormalvalue": "",
+      "highnormalvalue": ""
+    },
+    "225588": {
+      "itemid": "225588",
+      "label": "Tube Secured (Intubation)",
+      "abbreviation": "Tube Secured (Intubation)",
+      "linksto": "chartevents",
+      "category": "Intubation",
+      "unitname": "",
+      "param_type": "Checkbox",
+      "lownormalvalue": "",
+      "highnormalvalue": ""
+    },
+    "225590": {
+      "itemid": "225590",
+      "label": "Tracheal Confirmation (Intubation)",
+      "abbreviation": "Tracheal Confirmation (Intubation)",
+      "linksto": "chartevents",
+      "category": "Intubation",
+      "unitname": "",
+      "param_type": "Text",
+      "lownormalvalue": "",
+      "highnormalvalue": ""
+    },
+    "225592": {
+      "itemid": "225592",
+      "label": "ETT Size (Intubation)",
+      "abbreviation": "ETT Size (Intubation)",
+      "linksto": "chartevents",
+      "category": "Intubation",
+      "unitname": "",
+      "param_type": "Text",
+      "lownormalvalue": "",
+      "highnormalvalue": ""
+    },
+    "225593": {
+      "itemid": "225593",
+      "label": "Best Larynx View Obtained (Intubation)",
+      "abbreviation": "Best Larynx View Obtained (Intubation)",
+      "linksto": "chartevents",
+      "category": "Intubation",
+      "unitname": "",
+      "param_type": "Text",
+      "lownormalvalue": "",
+      "highnormalvalue": ""
+    },
+    "226166": {
+      "itemid": "226166",
+      "label": "No Complications (Intubation)",
+      "abbreviation": "No Complications (Intubation)",
+      "linksto": "chartevents",
+      "category": "Intubation",
+      "unitname": "",
+      "param_type": "Checkbox",
+      "lownormalvalue": "",
+      "highnormalvalue": ""
+    },
+    "226188": {
+      "itemid": "226188",
+      "label": "Timeout Performed by (Intubation)",
+      "abbreviation": "Timeout Performed by (Intubation)",
+      "linksto": "chartevents",
+      "category": "Intubation",
+      "unitname": "",
+      "param_type": "Text",
+      "lownormalvalue": "",
+      "highnormalvalue": ""
+    },
+    "226189": {
+      "itemid": "226189",
+      "label": "Patient identified correctly by 2 means (Intubation)",
+      "abbreviation": "Patient identified correctly by 2 means (Intubatio",
+      "linksto": "chartevents",
+      "category": "Intubation",
+      "unitname": "",
+      "param_type": "Text",
+      "lownormalvalue": "",
+      "highnormalvalue": ""
+    },
+    "226190": {
+      "itemid": "226190",
+      "label": "Hand Cleansing prior to procedure (Intubation)",
+      "abbreviation": "Hand Cleansing prior to (Intubation)",
+      "linksto": "chartevents",
+      "category": "Intubation",
+      "unitname": "",
+      "param_type": "Checkbox",
+      "lownormalvalue": "",
+      "highnormalvalue": ""
+    },
+    "226191": {
+      "itemid": "226191",
+      "label": "Barrier precautions in place (Intubation)",
+      "abbreviation": "Barrier precautions in place (Intubation)",
+      "linksto": "chartevents",
+      "category": "Intubation",
+      "unitname": "",
+      "param_type": "Text",
+      "lownormalvalue": "",
+      "highnormalvalue": ""
+    },
+    "226429": {
+      "itemid": "226429",
+      "label": "ETT Type (Intubation)",
+      "abbreviation": "ETT Type (Intubation)",
+      "linksto": "chartevents",
+      "category": "Intubation",
+      "unitname": "",
+      "param_type": "Text",
+      "lownormalvalue": "",
+      "highnormalvalue": ""
+    },
+    "226430": {
+      "itemid": "226430",
+      "label": "Complications (Intubation)",
+      "abbreviation": "Complications (Intubation)",
+      "linksto": "chartevents",
+      "category": "Intubation",
+      "unitname": "",
+      "param_type": "Text",
+      "lownormalvalue": "",
+      "highnormalvalue": ""
+    },
+    "226431": {
+      "itemid": "226431",
+      "label": "Verification of (Intubation)",
+      "abbreviation": "Verification of (Intubation)",
+      "linksto": "chartevents",
+      "category": "Intubation",
+      "unitname": "",
+      "param_type": "Text",
+      "lownormalvalue": "",
+      "highnormalvalue": ""
+    },
+    "226432": {
+      "itemid": "226432",
+      "label": "Drugs (Intubation)",
+      "abbreviation": "Drugs (Intubation)",
+      "linksto": "chartevents",
+      "category": "Intubation",
+      "unitname": "",
+      "param_type": "Text",
+      "lownormalvalue": "",
+      "highnormalvalue": ""
+    },
+    "226732": {
+      "itemid": "226732",
+      "label": "O2 Delivery Device(s)",
+      "abbreviation": "O2 Delivery Device(s)",
+      "linksto": "chartevents",
+      "category": "Respiratory",
+      "unitname": "",
+      "param_type": "Text",
+      "lownormalvalue": "",
+      "highnormalvalue": ""
+    },
+    "226814": {
+      "itemid": "226814",
+      "label": "Known difficult intubation",
+      "abbreviation": "Known difficult intubation",
+      "linksto": "chartevents",
+      "category": "Respiratory",
+      "unitname": "",
+      "param_type": "Text",
+      "lownormalvalue": "",
+      "highnormalvalue": ""
+    },
+    "227021": {
+      "itemid": "227021",
+      "label": "Intubated_ApacheIV",
+      "abbreviation": "Intubated_ApacheIV",
+      "linksto": "chartevents",
+      "category": "Scores - APACHE IV (2)",
+      "unitname": "",
+      "param_type": "Checkbox",
+      "lownormalvalue": "",
+      "highnormalvalue": ""
+    },
+    "227210": {
+      "itemid": "227210",
+      "label": "Propofol (Intubation)",
+      "abbreviation": "Propofol (Intubation)",
+      "linksto": "chartevents",
+      "category": "Intubation",
+      "unitname": "mg",
+      "param_type": "Numeric",
+      "lownormalvalue": "",
+      "highnormalvalue": ""
+    },
+    "227211": {
+      "itemid": "227211",
+      "label": "Ketamine (Intubation)",
+      "abbreviation": "Ketamine (Intubation)",
+      "linksto": "chartevents",
+      "category": "Intubation",
+      "unitname": "mg",
+      "param_type": "Numeric",
+      "lownormalvalue": "",
+      "highnormalvalue": ""
+    },
+    "227212": {
+      "itemid": "227212",
+      "label": "Etomidate (Intubation)",
+      "abbreviation": "Etomidate (Intubation)",
+      "linksto": "chartevents",
+      "category": "Intubation",
+      "unitname": "mg",
+      "param_type": "Numeric",
+      "lownormalvalue": "",
+      "highnormalvalue": ""
+    },
+    "227213": {
+      "itemid": "227213",
+      "label": "Vecuronium (Intubation)",
+      "abbreviation": "Vecuronium (Intubation)",
+      "linksto": "chartevents",
+      "category": "Intubation",
+      "unitname": "mg",
+      "param_type": "Numeric",
+      "lownormalvalue": "",
+      "highnormalvalue": ""
+    },
+    "227214": {
+      "itemid": "227214",
+      "label": "Cis-atracurium (Intubation)",
+      "abbreviation": "Cis-atracurium (Intubation)",
+      "linksto": "chartevents",
+      "category": "Intubation",
+      "unitname": "mg",
+      "param_type": "Numeric",
+      "lownormalvalue": "",
+      "highnormalvalue": ""
+    },
+    "227215": {
+      "itemid": "227215",
+      "label": "Succynlocholine (Intubation)",
+      "abbreviation": "Succynlocholine (Intubation)",
+      "linksto": "chartevents",
+      "category": "Intubation",
+      "unitname": "mg",
+      "param_type": "Numeric",
+      "lownormalvalue": "",
+      "highnormalvalue": ""
+    },
+    "227565": {
+      "itemid": "227565",
+      "label": "Ventilator Tank #1",
+      "abbreviation": "Ventilator Tank #1",
+      "linksto": "chartevents",
+      "category": "Respiratory",
+      "unitname": "None",
+      "param_type": "Numeric",
+      "lownormalvalue": "",
+      "highnormalvalue": ""
+    },
+    "227566": {
+      "itemid": "227566",
+      "label": "Ventilator Tank #2",
+      "abbreviation": "Ventilator Tank #2",
+      "linksto": "chartevents",
+      "category": "Respiratory",
+      "unitname": "None",
+      "param_type": "Numeric",
+      "lownormalvalue": "",
+      "highnormalvalue": ""
+    },
+    "228065": {
+      "itemid": "228065",
+      "label": "Hand Cleansing prior to procedure (Intubation)",
+      "abbreviation": "Hand Cleansing prior to procedure (Intubation)",
+      "linksto": "chartevents",
+      "category": "Intubation",
+      "unitname": "",
+      "param_type": "Text",
+      "lownormalvalue": "",
+      "highnormalvalue": ""
+    },
+    "228066": {
+      "itemid": "228066",
+      "label": "Unable to complete Airway Assessment (Intubation)",
+      "abbreviation": "Unable to complete  Assessment (Intubation)",
+      "linksto": "chartevents",
+      "category": "Intubation",
+      "unitname": "",
+      "param_type": "Text",
+      "lownormalvalue": "",
+      "highnormalvalue": ""
+    },
+    "228067": {
+      "itemid": "228067",
+      "label": "Stylette (Intubation)",
+      "abbreviation": "Stylette (Intubation)",
+      "linksto": "chartevents",
+      "category": "Intubation",
+      "unitname": "",
+      "param_type": "Text",
+      "lownormalvalue": "",
+      "highnormalvalue": ""
+    },
+    "228068": {
+      "itemid": "228068",
+      "label": "Bougie (Intubation)",
+      "abbreviation": "Bougie (Intubation)",
+      "linksto": "chartevents",
+      "category": "Intubation",
+      "unitname": "",
+      "param_type": "Text",
+      "lownormalvalue": "",
+      "highnormalvalue": ""
+    },
+    "228069": {
+      "itemid": "228069",
+      "label": "Tube Secured (Intubation)",
+      "abbreviation": "Tube Secured (Intubation)",
+      "linksto": "chartevents",
+      "category": "Intubation",
+      "unitname": "",
+      "param_type": "Text",
+      "lownormalvalue": "",
+      "highnormalvalue": ""
+    },
+    "228070": {
+      "itemid": "228070",
+      "label": "The Attending/Supervisor is the Clinical Operator (Intubation)",
+      "abbreviation": "The Attending/Supervisor (Intubation)",
+      "linksto": "chartevents",
+      "category": "Intubation",
+      "unitname": "",
+      "param_type": "Checkbox",
+      "lownormalvalue": "",
+      "highnormalvalue": ""
+    },
+    "228071": {
+      "itemid": "228071",
+      "label": "I was present during the above procedure and agree with the checklist (Intubation)",
+      "abbreviation": "I was present during the procedure (Intubation)",
+      "linksto": "chartevents",
+      "category": "Intubation",
+      "unitname": "",
+      "param_type": "Checkbox",
+      "lownormalvalue": "",
+      "highnormalvalue": ""
+    },
+    "228112": {
+      "itemid": "228112",
+      "label": "GCSVerbalApacheIIValue (intubated)",
+      "abbreviation": "GCSVerbalApacheIIValue (intubated)",
+      "linksto": "chartevents",
+      "category": "Scores - APACHE II",
+      "unitname": "",
+      "param_type": "Text",
+      "lownormalvalue": "",
+      "highnormalvalue": ""
+    },
+    "228643": {
+      "itemid": "228643",
+      "label": "Barrier precautions in place (Intubation)",
+      "abbreviation": "Barrier precautions in place (Intubation)",
+      "linksto": "chartevents",
+      "category": "Intubation",
+      "unitname": "",
+      "param_type": "Text",
+      "lownormalvalue": "",
+      "highnormalvalue": ""
+    },
+    "229314": {
+      "itemid": "229314",
+      "label": "Ventilator Mode (Hamilton)",
+      "abbreviation": "Ventilator Mode (Hamilton)",
+      "linksto": "chartevents",
+      "category": "Respiratory",
+      "unitname": "",
+      "param_type": "Text",
+      "lownormalvalue": "",
+      "highnormalvalue": ""
+    },
+    "229784": {
+      "itemid": "229784",
+      "label": "Code Status (Intubation)",
+      "abbreviation": "Code Status (Intubation)",
+      "linksto": "chartevents",
+      "category": "Intubation",
+      "unitname": "",
+      "param_type": "Text",
+      "lownormalvalue": "",
+      "highnormalvalue": ""
+    },
+    "229786": {
+      "itemid": "229786",
+      "label": "Preoxygenation (Intubation)",
+      "abbreviation": "Preoxygenation (Intubation)",
+      "linksto": "chartevents",
+      "category": "Intubation",
+      "unitname": "",
+      "param_type": "Text",
+      "lownormalvalue": "",
+      "highnormalvalue": ""
+    },
+    "229787": {
+      "itemid": "229787",
+      "label": "Rigid Stylette (Intubation)",
+      "abbreviation": "Rigid Stylette (Intubation)",
+      "linksto": "chartevents",
+      "category": "Intubation",
+      "unitname": "",
+      "param_type": "Text",
+      "lownormalvalue": "",
+      "highnormalvalue": ""
+    },
+    "229788": {
+      "itemid": "229788",
+      "label": "Rocuronium (Intubation)",
+      "abbreviation": "Rocuronium (Intubation)",
+      "linksto": "chartevents",
+      "category": "Intubation",
+      "unitname": "mg",
+      "param_type": "Numeric",
+      "lownormalvalue": "",
+      "highnormalvalue": ""
+    },
+    "229789": {
+      "itemid": "229789",
+      "label": "Phenylephrine (Intubation)",
+      "abbreviation": "Phenylephrine (Intubation)",
+      "linksto": "chartevents",
+      "category": "Intubation",
+      "unitname": "mcg",
+      "param_type": "Numeric",
+      "lownormalvalue": "",
+      "highnormalvalue": ""
+    }
+  },
+  "selected_respiratory_procedure_dictionary_items": {
+    "224385": {
+      "itemid": "224385",
+      "label": "Intubation",
+      "abbreviation": "Intubation",
+      "linksto": "procedureevents",
+      "category": "1-Intubation/Extubation",
+      "unitname": "None",
+      "param_type": "Processes",
+      "lownormalvalue": "",
+      "highnormalvalue": ""
+    },
+    "225448": {
+      "itemid": "225448",
+      "label": "Percutaneous Tracheostomy",
+      "abbreviation": "Percutaneous Tracheostomy",
+      "linksto": "procedureevents",
+      "category": "1-Intubation/Extubation",
+      "unitname": "None",
+      "param_type": "Processes",
+      "lownormalvalue": "",
+      "highnormalvalue": ""
+    },
+    "225468": {
+      "itemid": "225468",
+      "label": "Unplanned Extubation (patient-initiated)",
+      "abbreviation": "Unplanned Extubation (patient-initiated)",
+      "linksto": "procedureevents",
+      "category": "1-Intubation/Extubation",
+      "unitname": "None",
+      "param_type": "Processes",
+      "lownormalvalue": "",
+      "highnormalvalue": ""
+    },
+    "225477": {
+      "itemid": "225477",
+      "label": "Unplanned Extubation (non-patient initiated)",
+      "abbreviation": "Unplanned Extubation (non-patient initiated)",
+      "linksto": "procedureevents",
+      "category": "1-Intubation/Extubation",
+      "unitname": "None",
+      "param_type": "Processes",
+      "lownormalvalue": "",
+      "highnormalvalue": ""
+    },
+    "225792": {
+      "itemid": "225792",
+      "label": "Invasive Ventilation",
+      "abbreviation": "Invasive Ventilation",
+      "linksto": "procedureevents",
+      "category": "2-Ventilation",
+      "unitname": "None",
+      "param_type": "Processes",
+      "lownormalvalue": "",
+      "highnormalvalue": ""
+    },
+    "225794": {
+      "itemid": "225794",
+      "label": "Non-invasive Ventilation",
+      "abbreviation": "Non-invasive Ventilation",
+      "linksto": "procedureevents",
+      "category": "2-Ventilation",
+      "unitname": "None",
+      "param_type": "Processes",
+      "lownormalvalue": "",
+      "highnormalvalue": ""
+    },
+    "226237": {
+      "itemid": "226237",
+      "label": "Open Tracheostomy",
+      "abbreviation": "Open Tracheostomy",
+      "linksto": "procedureevents",
+      "category": "1-Intubation/Extubation",
+      "unitname": "None",
+      "param_type": "Processes",
+      "lownormalvalue": "",
+      "highnormalvalue": ""
+    },
+    "227194": {
+      "itemid": "227194",
+      "label": "Extubation",
+      "abbreviation": "Extubation",
+      "linksto": "procedureevents",
+      "category": "1-Intubation/Extubation",
+      "unitname": "None",
+      "param_type": "Processes",
+      "lownormalvalue": "",
+      "highnormalvalue": ""
+    }
+  },
+  "interpretation": [
+    "BiPAP/CPAP device markers document noninvasive support, not new-onset respiratory decompensation.",
+    "The first documented NIV marker is first in this available ICU chart inventory; prior device observations are not forward-filled or assumed continuously true between observations.",
+    "A recorded device category of None is not a measurement of room-air physiology or proof of no oxygen/support.",
+    "Absence of selected procedure events cannot exclude invasive or noninvasive ventilation.",
+    "This is not comprehensive respiratory-support phenotyping; use validated multi-table support concepts and adjudication before event analysis."
+  ],
+  "input_hashes": {
+    "local-data/mimic-iv-demo-2.2/icu/chartevents.csv.gz": "90f096ad3db847ed1aaec073f8d86053c51fea7b616d3b046410e030f083d560",
+    "local-data/mimic-iv-demo-2.2/icu/d_items.csv.gz": "1690467a822345226a041c1149237c418aa60098c6b699fb4cef64d73588a01f",
+    "local-data/mimic-iv-demo-2.2/icu/procedureevents.csv.gz": "37454f286dc1eee6cef666b4fdf91452eb8bea6bfc3cf98d4ad179ebb4a741fa",
+    "audits/spo2/waveform/header_index.csv": "fde0ba989872816e2d08a236e8d738262d0562152fc8c322bc298f6dc84757bc",
+    "audits/spo2/clinical_demo/manifest.json": "d3b57590706dfe81fb4fd2b95ae00a9aef1f31ad766e6be10fd79e95363fc4e7",
+    "audits/spo2/clinical_demo/summary.json": "2592ab4745a2ad4c99b2e9e7e57c34d402cde41e03954560e324bc539c5e5424"
+  },
+  "csv_sha256": "509e44610790c1de37eb54c559c5ffe31b2331812f2a136d1faf1800e586fc71",
+  "script_sha256": "85e43833399a901e4fa895acbed226ce86741e72c15a4a78304ffb53356cef6f"
+}
