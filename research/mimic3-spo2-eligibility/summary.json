@@ -1,0 +1,188 @@
+{
+  "actual_binary_qc_records": 7284,
+  "actual_binary_qc_samples_record_sum": 436441434,
+  "adult_status": "unknown_clinical_demographics_required",
+  "base_commit": "fa04f4c23ace7b7838edb261a8296a61687102ef",
+  "candidate_counts_by_cadence": {
+    "1hz_30min": {
+      "decoded_records": 2458,
+      "multiday_candidate_subjects": 939,
+      "signal_candidate_subjects": 1392,
+      "strict_multiday_candidate_subjects": 533
+    },
+    "1min_6h": {
+      "decoded_records": 4826,
+      "multiday_candidate_subjects": 1383,
+      "signal_candidate_subjects": 2377,
+      "strict_multiday_candidate_subjects": 859
+    }
+  },
+  "checkpoint_header_hash_verification_counts": {
+    "no_checkpoint": 13476,
+    "verified": 8771
+  },
+  "checkpoint_present_records": 8771,
+  "checkpoint_set_sha256": "ec1f506c79eb073a65d2d9240bd46bf743a1bfc06205e9df2dca01d7a820d446",
+  "checkpoint_validation_counts": {
+    "missing_checkpoint": 13476,
+    "verified_current": 8771
+  },
+  "clinical_cohort_ascertainment_complete": false,
+  "complete_current_sample_assessment": false,
+  "complete_header_parse": true,
+  "current_header_set_sha256": "3913def809ce735bb2dd7a9856311014c268566b6f53c0c2a0e4c7c982d03f38",
+  "data_outputs": {
+    "multiday_signal_candidates.csv": {
+      "bytes": 1209272,
+      "sha256": "d020b06b173a85bc871c09116c9ddf7e9b8daadc0fb50964b6ec284b7f0dd281"
+    },
+    "patient_log.csv": {
+      "bytes": 5343489,
+      "sha256": "b3b89ba3e4f4abd24fe198533b9bc804a68a093932f5e334d02f9b57245c2289"
+    },
+    "record_qc_log.csv.gz": {
+      "bytes": 3993200,
+      "sha256": "a682413b3f363b58293fd302b38fb82bf8361315b570fdf795389f2ea5040eba"
+    },
+    "recording_day_qc.csv.gz": {
+      "bytes": 740576,
+      "sha256": "e525d70e02caec825d45425f78330de2213cee78e385ecde35b412319142c96c"
+    },
+    "signal_candidates.csv": {
+      "bytes": 1940989,
+      "sha256": "e91cbe4814472ea77620891fdc7b03cafe47d2dc52a1546ebce478d622061651"
+    },
+    "windows.csv.gz": {
+      "bytes": 7367744,
+      "sha256": "d7f55c401f16cd620227d70c33776a7ce4ccf6cfbb2d54a5ee8e2d987f25d419"
+    }
+  },
+  "dataset": "MIMIC-III Waveform Database Matched Subset",
+  "dataset_source": "https://physionet.org/content/mimic3wdb-matched/1.0/",
+  "dataset_version": "1.0",
+  "every_indexed_numeric_record_exported": true,
+  "every_indexed_subject_exported": true,
+  "expected_documented_counts": {
+    "numeric_records": 22247,
+    "subjects": 10282
+  },
+  "export_version": "2026-11-27.1",
+  "full_documented_public_signal_census_complete": false,
+  "header_present_records": 22247,
+  "header_status_counts": {
+    "parsed": 22247
+  },
+  "indexed_all_monitor_subjects": 10282,
+  "indexed_numeric_records": 22247,
+  "indexed_numeric_subjects": 10269,
+  "license": "ODbL-1.0",
+  "max_samples_per_decoded_record": 1984611,
+  "max_verified_data_bytes_per_record": 83008656,
+  "metric_interpretation": {
+    "candidate_lists": "One row per subject; signal sufficiency only. Multiday membership requires at least two qualified recording days in one individual record.",
+    "day_origin": "24-hour intervals from each recording start; not hospital admission, ICU entry, or calendar midnight.",
+    "entropy_estimation": "No sample entropy or template-match counts have been computed; continuity and nonconstant values do not prove a finite, reliable or clinically useful estimator.",
+    "header_evidence": "Advertised channel presence is counted separately from sample-verified sufficiency.",
+    "record_sums": "Per-record audit workloads and findings; not unique patient-time totals. Overlapping records and shared files are not deduplicated or merged.",
+    "unknown": "Missing, stale, mismatched or failed evidence never becomes a negative eligibility result.",
+    "verified_maxima": "Maximum within a single current verified record; lower bounds while any applicable records remain unresolved."
+  },
+  "multiday_signal_candidate_subjects": 2205,
+  "nominal_spo2_data_bytes_expected_parsed_headers_record_sum": 47697039828,
+  "patient_signal_status_counts": {
+    "eligible": 3542,
+    "ineligible": 602,
+    "no_numeric_record": 13,
+    "unknown": 6125
+  },
+  "qc_version": "2026-11-27.2",
+  "ready_for_admission_day_analysis": "unknown_clinical_linkage_required",
+  "ready_for_recovery_analysis": "unknown_clinical_linkage_required",
+  "ready_for_ventilation_analysis": "unknown_clinical_linkage_required",
+  "recording_day_counts": {
+    "1hz_30min": 6175,
+    "1min_6h": 14260,
+    "minimum_eligible": 14946,
+    "strict_eligible": 8796,
+    "total": 20435
+  },
+  "rules": {
+    "1hz_30min": {
+      "period_seconds": 1,
+      "samples": 1800
+    },
+    "1min_6h": {
+      "period_seconds": 60,
+      "samples": 360
+    },
+    "clinical_eligibility": "unknown until authorized temporal clinical linkage",
+    "constant_windows": "continuity sufficient; relative-SD entropy not eligible when no digital variation",
+    "daily_windows": "only globally packed windows fully contained in a 24-hour recording day count toward that day's eligibility; this is conservative near boundaries",
+    "day_origin": "recording start; NOT admission or ICU entry",
+    "gaps": "never interpolated, filled, or concatenated",
+    "missing": "format-16 digital -32768, checked before calibration",
+    "strict_daily_profile": "at least 18 valid hours, at least 3 valid hours in each 6-hour block, at least 4 variable 1-Hz windows or 2 variable minute-tier windows, and variable window starts in at least 2 distinct 6-hour blocks",
+    "valid_range": "0 < physical SpO2 <= 100 percent; upper rounding tolerance 1e-6",
+    "version": "2026-11-27.2",
+    "windows": "nonoverlapping full windows packed globally from each uninterrupted valid run; crossing recording-day boundaries are retained for signal/event eligibility"
+  },
+  "sample_audit_status_counts": {
+    "decoded": 7284,
+    "excluded_by_header": 1478,
+    "failed": 9,
+    "unknown": 13476
+  },
+  "sample_entropy_estimator_status": "not_computed_match_counts_unassessed",
+  "sample_signal_status_counts": {
+    "eligible": 6153,
+    "ineligible": 2609,
+    "unknown": 13485
+  },
+  "schema_version": 1,
+  "scope": "All subjects in public RECORDS and all numerics records in public RECORDS-numerics; NOT all MIMIC-III clinical patients or admissions",
+  "scope_status": "complete_public_index_census",
+  "signal_candidate_subjects": 3542,
+  "source_indexes": {
+    "RECORDS": {
+      "bytes": 133666,
+      "sha256": "5fc2fbba26a6267c3158a0646db9156070cfab78be2d44e79bbf22f46094dd9a"
+    },
+    "RECORDS-numerics": {
+      "bytes": 845386,
+      "sha256": "c930ae1c51f45c7326659b8cfe2bc8491b34e3ee50045f9e62d01738ba33bebd"
+    }
+  },
+  "spo2_advertised_header_records": 21599,
+  "spo2_header_status_counts": {
+    "absent": 648,
+    "single_percent_channel": 21599
+  },
+  "strict_multiday_signal_candidate_subjects": 1344,
+  "subjects_with_known_nominal_overlap": 372,
+  "subjects_without_numeric_record": [
+    8906,
+    21514,
+    27235,
+    41863,
+    44908,
+    51670,
+    61856,
+    62564,
+    68676,
+    73020,
+    75261,
+    78678,
+    87500
+  ],
+  "subjects_without_numeric_record_count": 13,
+  "valid_spo2_samples_record_sum": 373812336,
+  "verified_data_bytes_record_sum": 14670865826,
+  "window_counts": {
+    "1hz_30min": 156248,
+    "1min_6h": 22970,
+    "constant_relative_sd_undefined": 7782,
+    "crossing_record_day_boundary": 6575,
+    "total": 179218,
+    "variable_eligible": 171436
+  }
+}

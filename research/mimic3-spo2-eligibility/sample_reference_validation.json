@@ -1,0 +1,22 @@
+{
+  "scope": "Independent reference comparison on the two complete source binaries retained from initial access probes; not full dataset verification",
+  "wfdb_version": "5.5.1",
+  "checks": [
+    {
+      "record_path": "p00/p000020/p000020-2183-04-28-17-47n",
+      "samples_compared": 1315,
+      "fs_hz": 0.0166666666667,
+      "matches_wfdb_physical_values_and_missingness": true,
+      "header_sha256": "c30e1b9e99da36eca1b67b297d08cb7281c733e4a12bd63616287275ac4f1a2b",
+      "data_sha256": "b0808651fb543dd7eb5923bdd1f44a8ff40ec0b6e9c877ae51fe3abf683d3f9e"
+    },
+    {
+      "record_path": "p00/p008452/p008452-2132-01-15-07-41n",
+      "samples_compared": 27611,
+      "fs_hz": 1.0,
+      "matches_wfdb_physical_values_and_missingness": true,
+      "header_sha256": "bba47966ff362d8fbdcb4e4d0c76c53ed1d37becaa5e1c629a813e57cf5f488f",
+      "data_sha256": "89c5d3ebd6e0bec437c862fd7f6f5753c1c2e52aa106c85fe8d9269bf0581bd7"
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+name: MIMIC-III public SpO2 census
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - research/mimic3-spo2-eligibility-20261127
+    paths:
+      - .github/workflows/mimic3-spo2-census.yml
+      - scripts/run_mimic3_spo2_census.py
+      - scripts/mimic3_spo2_inventory.py
+      - scripts/mimic3_spo2_qc.py
+      - scripts/mimic3_spo2_export_log.py
+      - scripts/mimic3_spo2_report.py
+      - requirements-spo2.txt
+      - research/mimic3-spo2-eligibility/resume_seed.tar.gz
+      - research/mimic3-spo2-eligibility/resume_seed_manifest.json
+
+permissions:
+  contents: write
+
+concurrency:
+  group: mimic3-spo2-public-${{ github.ref_name }}
+  cancel-in-progress: false
+
+jobs:
+  public-census:
+    if: github.ref == 'refs/heads/research/mimic3-spo2-eligibility-20261127'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 325
+    env:
+      MIMIC_CENSUS_BRANCH: research/mimic3-spo2-eligibility-20261127
+      MIMIC_CENSUS_OUT: research/mimic3-spo2-eligibility
+    steps:
+      - name: Set the runtime checkpoint directory
+        shell: bash
+        run: printf 'MIMIC_CENSUS_CACHE=%s\n' "$RUNNER_TEMP/mimic3-spo2-cache" >> "$GITHUB_ENV"
+
+      - name: Check out the authorized research branch
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.ref_name }}
+          fetch-depth: 0
+          persist-credentials: true
+
+      - name: Set up Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+
+      - name: Install the public-audit dependencies
+        run: python -m pip install --disable-pip-version-check -r requirements-spo2.txt
+
+      - name: Verify scientific processing rules
+        run: python -m unittest discover -s tests -p 'test_mimic3_spo2_*.py' -v
+
+      - name: Restore public source/checkpoint cache
+        id: restore-public-cache
+        uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          key: mimic3-spo2-public-v1-${{ runner.os }}-${{ github.ref_name }}-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: |
+            mimic3-spo2-public-v1-${{ runner.os }}-${{ github.ref_name }}-
+          path: |
+            ${{ env.MIMIC_CENSUS_CACHE }}/RECORDS
+            ${{ env.MIMIC_CENSUS_CACHE }}/RECORDS-numerics
+            ${{ env.MIMIC_CENSUS_CACHE }}/p??
+            ${{ env.MIMIC_CENSUS_CACHE }}/sample-qc
+            ${{ env.MIMIC_CENSUS_CACHE }}/spo2-digital
+            ${{ env.MIMIC_CENSUS_CACHE }}/source_cooldown.json
+            ${{ env.MIMIC_CENSUS_CACHE }}/source_response_events.jsonl
+
+      - name: Continue the public census with a checkpoint deadline
+        id: census
+        run: |
+          python scripts/run_mimic3_spo2_census.py \
+            --cache "$MIMIC_CENSUS_CACHE" \
+            --out "$MIMIC_CENSUS_OUT" \
+            --seed "$MIMIC_CENSUS_OUT/resume_seed.tar.gz" \
+            --seed-manifest "$MIMIC_CENSUS_OUT/resume_seed_manifest.json" \
+            --max-minutes 280 --header-workers 4 --qc-workers 8
+
+      - name: Render measured checkpoint status
+        if: ${{ always() && !cancelled() }}
+        run: |
+          if test -f "$MIMIC_CENSUS_OUT/summary.json"; then
+            python scripts/mimic3_spo2_report.py --out "$MIMIC_CENSUS_OUT"
+            cat "$MIMIC_CENSUS_OUT/STATUS.md" >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - name: Save public checkpoints for a subsequent manual continuation
+        if: ${{ always() && !cancelled() && steps.restore-public-cache.outcome != 'skipped' }}
+        uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          key: ${{ steps.restore-public-cache.outputs.cache-primary-key }}
+          path: |
+            ${{ env.MIMIC_CENSUS_CACHE }}/RECORDS
+            ${{ env.MIMIC_CENSUS_CACHE }}/RECORDS-numerics
+            ${{ env.MIMIC_CENSUS_CACHE }}/p??
+            ${{ env.MIMIC_CENSUS_CACHE }}/sample-qc
+            ${{ env.MIMIC_CENSUS_CACHE }}/spo2-digital
+            ${{ env.MIMIC_CENSUS_CACHE }}/source_cooldown.json
+            ${{ env.MIMIC_CENSUS_CACHE }}/source_response_events.jsonl
+
+      - name: Retain the public log snapshot and execution receipts
+        if: ${{ always() && !cancelled() }}
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: mimic3-spo2-public-logs-${{ github.run_id }}-${{ github.run_attempt }}
+          retention-days: 30
+          compression-level: 6
+          if-no-files-found: warn
+          path: |
+            research/mimic3-spo2-eligibility/*.csv
+            research/mimic3-spo2-eligibility/*.csv.gz
+            research/mimic3-spo2-eligibility/*.json
+            research/mimic3-spo2-eligibility/*.md
+            research/mimic3-spo2-eligibility/SHA256SUMS.txt
+            ${{ env.MIMIC_CENSUS_CACHE }}/logs/*.log
+
+      - name: Commit only the public research logs to this branch
+        if: ${{ always() && !cancelled() && steps.census.outcome != 'skipped' }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git branch --show-current)" = "$MIMIC_CENSUS_BRANCH"
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          out = Path(os.environ['MIMIC_CENSUS_OUT'])
+          receipt_path = out / 'census_run.json'
+          if not receipt_path.exists():
+              raise SystemExit('No new execution receipt; refusing to publish an old snapshot as this run.')
+          receipt = json.loads(receipt_path.read_text())
+          if (receipt.get('github_run_id') != os.environ['GITHUB_RUN_ID']
+                  or receipt.get('github_run_attempt') != os.environ['GITHUB_RUN_ATTEMPT']):
+              raise SystemExit('Execution receipt belongs to a different run; no stale-snapshot publication.')
+          if receipt.get('export_returncode') != 0:
+              raise SystemExit('No successful new export; existing snapshot retained.')
+          summary = json.loads((out / 'summary.json').read_text())
+          assert summary['dataset_version'] == '1.0'
+          assert summary['dataset_source'] == 'https://physionet.org/content/mimic3wdb-matched/1.0/'
+          assert summary['clinical_cohort_ascertainment_complete'] is False
+          allowed = ['patient_log.csv', 'record_qc_log.csv', 'record_qc_log.csv.gz',
+                     'signal_candidates.csv', 'multiday_signal_candidates.csv',
+                     'recording_day_qc.csv.gz', 'windows.csv.gz', 'record_inventory.csv',
+                     'record_inventory.csv.gz', 'inventory_manifest.json', 'summary.json',
+                     'export_manifest.json', 'SHA256SUMS.txt', 'STATUS.md', 'census_run.json']
+          for name in allowed:
+              p = out / name
+              if p.exists() and p.stat().st_size > 95 * 1024 * 1024:
+                  raise SystemExit(f'{name} exceeds the conservative Git file limit; full log remains in the run artifact.')
+          (Path(os.environ['RUNNER_TEMP']) / 'mimic-public-log-paths.txt').write_text(
+              ''.join(str(out / name) + '\n' for name in allowed))
+          PY
+          while IFS= read -r path; do
+            if test -f "$path"; then
+              git add -f -- "$path"
+            elif git ls-files --error-unmatch -- "$path" >/dev/null 2>&1; then
+              git add -u -- "$path"
+            fi
+          done < "$RUNNER_TEMP/mimic-public-log-paths.txt"
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Update public MIMIC-III SpO2 census checkpoint [skip ci]'
+          git fetch origin "$MIMIC_CENSUS_BRANCH"
+          if ! git rebase "origin/$MIMIC_CENSUS_BRANCH"; then
+            git rebase --abort
+            exit 1
+          fi
+          git push origin "HEAD:refs/heads/$MIMIC_CENSUS_BRANCH"

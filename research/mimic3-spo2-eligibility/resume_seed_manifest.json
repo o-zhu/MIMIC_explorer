@@ -1,0 +1,17 @@
+{
+  "source": "https://physionet.org/files/mimic3wdb-matched/1.0/",
+  "source_access": "open",
+  "seed_sha256": "bb2294b9ff9911a5771894b8c808b18c442830e9841bdcb25bb08051ff2e35bb",
+  "seed_bytes": 2583136,
+  "members": 4818,
+  "headers": 4444,
+  "sample_qc_checkpoints": 205,
+  "verified_digital_arrays": 167,
+  "excludes": "No clinical tables, credentials, in-flight binaries, locks or operational cooldown states",
+  "member_manifest_sha256": "e63f21985f8e0f77e95e6191b0ef0f544a572f3e0607c38f5d1fb074dccf1d63",
+  "archive": "resume_seed.tar.gz",
+  "archive_sha256": "bb2294b9ff9911a5771894b8c808b18c442830e9841bdcb25bb08051ff2e35bb",
+  "dataset_version": "1.0",
+  "source_page": "https://physionet.org/content/mimic3wdb-matched/1.0/",
+  "public_only": true
+}

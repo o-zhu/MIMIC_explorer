@@ -1,0 +1,56 @@
+{
+  "checked_utc": "2026-11-28T05:24:16.036287+00:00",
+  "synthetic_unit_tests": {
+    "passed": 63,
+    "failed": 0,
+    "command": "python -m unittest discover -s tests -p 'test_mimic3_spo2_*.py' -q",
+    "scope": "parser, decoder, gap/clock semantics, cohort export, authorized clinical linker; all unit fixtures synthetic and excluded from measured logs"
+  },
+  "frozen_log_checks": {
+    "unique_public_subjects": 10282,
+    "unique_numeric_records": 22247,
+    "all_clinical_fields_unknown": true,
+    "no_synthetic_subject_zero_in_logs": true,
+    "exact_artifact_hashes_verified": [
+      "export_manifest.json",
+      "multiday_signal_candidates.csv",
+      "patient_log.csv",
+      "record_qc_log.csv.gz",
+      "recording_day_qc.csv.gz",
+      "signal_candidates.csv",
+      "summary.json",
+      "windows.csv.gz"
+    ]
+  },
+  "independent_reference_checks": {
+    "real_headers": 100,
+    "signal_descriptors": 1700,
+    "header_failures": 0,
+    "real_binary_records": 2,
+    "physical_value_or_missingness_mismatches": 0
+  },
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "packages": {
+    "numpy": "2.5.5",
+    "requests": "2.34.2",
+    "httpx": "0.28.1",
+    "socksio": "1.0.0",
+    "wfdb": "5.5.1"
+  },
+  "script_sha256": {
+    "mimic3_spo2_clinical_link.py": "4d7c325baf225003a1d205419715492c8a7ce1504e1b2e787052238011b5cda8",
+    "mimic3_spo2_export_log.py": "38b7fdc247cd7fc3dd4d261a964d5fa469acdb85904d0f58ae76aa0098caf16a",
+    "mimic3_spo2_inventory.py": "e01e2377428f1ecc7f493cd50bf3f1fb13113577e3621d46f43c5c0d92342d9e",
+    "mimic3_spo2_qc.py": "74b2849cfc1c4a83f9cbb072b61e467b9bb148aaf73ef52cfddecdf55df5c02c",
+    "mimic3_spo2_report.py": "e62607573027f4671c15475e81f71d7959dd45568d2ffd6322ac12a423750cdb"
+  },
+  "validation_scope": "Initial frozen local checkpoint; later batch exports have their own export_manifest.json and census_run.json",
+  "validated_initial_summary_sha256": "c7c613d3dc43cbaed5e7258a76411ae56a2fd7bb919ffb6d6d2cdfe92518c241",
+  "batch_runner_validation": {
+    "offline_tests_passed": 9,
+    "full_synthetic_two_phase_runner_test": "passed with zero network requests; fixtures excluded from measured logs",
+    "scope": "fixed source guard, shared cooldown/rate behavior, sticky access stops, archive integrity and allowlist, resume and child-process shutdown",
+    "runner_sha256": "7411417c86d22d18f636797b3bd39c845c6f6f9e25ac408232a0004dbeb3fa91",
+    "workflow_sha256": "8508b4adefc22a8af490bf500c11b5170969995fa06ee8fe3c891f617d5732fd"
+  }
+}

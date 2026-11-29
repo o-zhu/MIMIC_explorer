@@ -1,6 +1,10 @@
 # MIMIC Atlas — recovery edition
 
-## SpO₂ entropy eligibility census · 2026-11-27
+## MIMIC-III SpO₂ eligibility audit · 2026-11-27
+
+[Eligibility log and measured status](research/mimic3-spo2-eligibility/STATUS.md). This log enumerates every public matched-monitor subject and numerics record, with actual sample-quality results where assessed, separate 1-Hz and minute-resolution tiers, explicit unresolved records, and a resumable batch pipeline. Admission-day, ventilation, and recovery eligibility requires authorized clinical linkage and is currently unknown. Read the completeness flags before treating this as a finished cohort.
+
+## MIMIC-IV SpO₂ entropy eligibility census · 2026-11-27
 
 New measured, reproducible availability logs are in **[audits/spo2](audits/spo2/README.md)**. They screen the complete **public MIMIC-IV Waveform v0.1.0** and **clinical demo v2.2**, retain every source patient/record and exclusion, and distinguish recording-day signal candidates from admission-aligned and event-linked analyses. The full credentialed MIMIC-IV clinical release is **not connected or enumerated**. These logs do not certify entropy precision or clinical decompensation/recovery.
 
@@ -12,7 +16,7 @@ New measured, reproducible availability logs are in **[audits/spo2](audits/spo2/
 
 This adds research logs and scripts; the historical explorer/workbench remains documented below.
 
-**Current status (2026-11-26):** The original deployed source was not recovered. The previous README is retained below as historical documentation, not a list of current files. New executable local-import workbench: `dist/`. See [Recovery ledger](RECOVERY.md) and [Workbench guide](WORKBENCH.md). No patient data or original fitted models are included. The previous site was not overwritten.
+**Application recovery status (2026-11-26):** The original deployed source was not recovered. The previous README is retained below as historical documentation, not a list of current files. New executable local-import workbench: `dist/`. See [Recovery ledger](RECOVERY.md) and [Workbench guide](WORKBENCH.md). The recovery workbench includes no original patient dataset or fitted models; the audit directories contain open-source-derived research logs. The previous site was not overwritten.
 
 ---
 

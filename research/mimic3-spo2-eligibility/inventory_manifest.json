@@ -1,0 +1,67 @@
+{
+  "all_data_bytes_expected": 48437246660,
+  "base_commit": "fa04f4c23ace7b7838edb261a8296a61687102ef",
+  "bytes_note": "Expected bytes inferred from uncompressed WFDB layout; shared file repeated across records is not deduplicated; not an HTTP Content-Length measurement",
+  "cache_only": true,
+  "cadence_record_counts": {
+    "1.0": 8937,
+    "60.0": 13310
+  },
+  "complete_header_parse": true,
+  "completed_utc": "2026-11-28T10:18:50.652609+00:00",
+  "dataset": "MIMIC-III Waveform Database Matched Subset",
+  "documented_all_monitor_subjects": 10282,
+  "documented_numeric_records": 22247,
+  "eligibility_scope": "All actual sample, admission-day, ventilation and recovery eligibility remains unknown from headers alone",
+  "header_scope": "Full public RECORDS-numerics index enumerated; only rows marked parsed have inspected headers, remaining rows are explicitly unresolved; no clinical tables or binary samples in this inventory",
+  "header_status_counts": {
+    "parsed": 22247
+  },
+  "indexed_all_monitor_subjects": 10282,
+  "indexed_numeric_records": 22247,
+  "indexed_numeric_subjects": 10269,
+  "license": "ODbL-1.0",
+  "min_request_interval_seconds": 0.5,
+  "network_bytes": 0,
+  "network_requests": 0,
+  "record_inventory_sha256": "9140625fb77024a745173f8a1f2e94ee2556922df8b393d3bbf14234f38fe8d3",
+  "records_nominal_at_least_48h_with_spo2": 6711,
+  "records_numerics_sha256": "c930ae1c51f45c7326659b8cfe2bc8491b34e3ee50045f9e62d01738ba33bebd",
+  "records_processed": 22247,
+  "records_sha256": "5fc2fbba26a6267c3158a0646db9156070cfab78be2d44e79bbf22f46094dd9a",
+  "schema_version": 1,
+  "script_sha256": "e01e2377428f1ecc7f493cd50bf3f1fb13113577e3621d46f43c5c0d92342d9e",
+  "source": "https://physionet.org/content/mimic3wdb-matched/1.0/",
+  "source_attempt_history": {
+    "first_pass": {},
+    "last_local_stop": null,
+    "standard_same_host_probe": null
+  },
+  "spo2_channel_status_counts": {
+    "absent": 648,
+    "single_percent_channel": 21599
+  },
+  "spo2_data_bytes_expected": 47697039828,
+  "started_utc": "2026-11-28T10:18:13.129773+00:00",
+  "stop_reason": "",
+  "subjects_with_spo2_in_header": 10059,
+  "subjects_without_numeric_record": [
+    8906,
+    21514,
+    27235,
+    41863,
+    44908,
+    51670,
+    61856,
+    62564,
+    68676,
+    73020,
+    75261,
+    78678,
+    87500
+  ],
+  "surrogate_end_convention": "Exclusive nominal end = header start + n_samples * canonical sample period; minute/second periods snapped within 1e-9 relative tolerance",
+  "validation_summary": null,
+  "version": "1.0",
+  "workers": 4
+}
